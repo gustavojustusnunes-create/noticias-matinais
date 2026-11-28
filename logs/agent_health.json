@@ -1,6 +1,6 @@
 {
-    "timestamp_scan": "2026-11-27T16:07:26.719370-03:00",
-    "data_hoje": "2026-11-27",
+    "timestamp_scan": "2026-11-28T14:42:57.659865-03:00",
+    "data_hoje": "2026-11-28",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
     "auto_recuperacoes": [],
@@ -8,23 +8,22 @@
         "journal": {
             "nome": "All News Journal (Edição Diária)",
             "status": "ONLINE",
-            "detalhe": "Edição publicada com sucesso (3 notícias).",
-            "ultima_edicao": "2026-11-27",
+            "detalhe": "Edição publicada com sucesso (4 notícias).",
+            "ultima_edicao": "2026-11-28",
             "horario_previsto": "05:20 BRT",
-            "total_itens": 3
+            "total_itens": 4
         },
         "finance": {
             "nome": "All News Finance",
-            "status": "ONLINE",
-            "detalhe": "Edição de mercado publicada (0 análises).",
-            "ultima_edicao": "2026-11-27",
-            "horario_previsto": "05:25 BRT",
-            "total_itens": 0
+            "status": "WEEKEND_REST",
+            "detalhe": "Mercados fechados aos fins de semana.",
+            "ultima_edicao": "Segunda-feira",
+            "horario_previsto": "Seg-Sex às 05:25"
         },
         "instagram": {
             "nome": "Instagram Daily Posts",
             "status": "PENDING",
-            "detalhe": "Ainda não postou a edição de hoje (2026-11-27).",
+            "detalhe": "Ainda não postou a edição de hoje (2026-11-28).",
             "ultima_edicao": "2026-11-18",
             "horario_previsto": "09:15 BRT"
         },
@@ -39,7 +38,7 @@
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-11-27 16:07 BRT",
+            "ultimo_scan": "2026-11-28 14:42 BRT",
             "incidentes_abertos": 0
         }
     }
