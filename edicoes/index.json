@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-11-29",
+  "data_extenso": "Domingo, 29 de Novembro de 2026",
+  "manchete": "Emergentes Superam Desenvolvidas: Reconfiguração Econômica Global Até 2034",
+  "arquivo_html": "2026-11-29.html"
+ },
+ {
   "data": "2026-11-28",
   "data_extenso": "Sábado, 28 de Novembro de 2026",
   "manchete": "Peso Colombiano: Desvalorização Acelerada e Desafios Fiscais Iminentes",
@@ -352,11 +358,5 @@
   "data_extenso": "Quinta-feira, 1 de Outubro de 2026",
   "manchete": "Após manifestações de estudantes de ensino médio, universidades aderem a bloqueios na França",
   "arquivo_html": "2026-10-01.html"
- },
- {
-  "data": "2026-09-30",
-  "data_extenso": "Quarta-feira, 30 de Setembro de 2026",
-  "manchete": "Execução de mulher no Tennessee é suspensa uma hora antes de ocorrer",
-  "arquivo_html": "2026-09-30.html"
  }
 ]
