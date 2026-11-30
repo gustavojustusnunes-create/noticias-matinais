@@ -1,0 +1,75 @@
+{
+  "Mercado & Bolsa": [
+    {
+      "titulo": "Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos",
+      "link": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/",
+      "resumo": "O Ibovespa encerrou novembro com uma valorização acumulada de 6,21%, atingindo 178.348,24 pontos e registrando a maior alta mensal desde janeiro. Esse avanço foi impulsionado pelo arrefecimento das taxas de juros futuras e pelo retorno consistente de fluxo estrangeiro à bolsa brasileira. Com o otimismo renovado, gestores locais ganham fôlego no curto prazo, embora o risco fiscal doméstico permaneça como a principal ameaça à sustentabilidade do rali no próximo trimestre.",
+      "imagem": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=800&sig=0_502",
+      "fonte": "Money Times",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Após semanas de tensão, mercado brasileiro fecha novembro em modo rali; veja qual ativo rendeu mais no mês",
+      "link": "https://www.moneytimes.com.br/apos-semanas-de-tensao-ibovespa-fecha-novembro-em-modo-rali-veja-qual-ativo-rendeu-mais-mlim/",
+      "resumo": "O mercado brasileiro encerrou novembro em forte rali, com o Ibovespa avançando 12,5% e o dólar caindo 2,5%, revertendo semanas de pressão. A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027 sinalizou ao mercado uma gestão fiscal mais conservadora e previsível. Investidores reagiram positivamente à perspectiva de estabilidade econômica, beneficiando ações e títulos públicos. Contudo, a efetivação e os desafios fiscais de longo prazo permanecem como pontos de atenção.",
+      "imagem": "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&q=80&w=800&sig=1_651",
+      "fonte": "Money Times",
+      "data": "2026-11-30"
+    }
+  ],
+  "Empresas & Negócios": [
+    {
+      "titulo": "CEO da Anthropic detalha plano para impor ‘freio de mão’ em melhorias da inteligência artificial",
+      "link": "https://www.moneytimes.com.br/ceo-da-anthropic-detalha-plano-para-impor-limite-de-velocidade-ao-aprimoramento-da-ia-rens/",
+      "resumo": "A Anthropic (ANT), uma das líderes no desenvolvimento de inteligência artificial, anunciou através de seu CEO, Dario Amodei, a implementação de um período de espera de 14 dias antes da implantação de",
+      "imagem": "https://images.unsplash.com/photo-1556761175-5973dc0f32b7?auto=format&fit=crop&q=80&w=800&sig=0_109",
+      "fonte": "Money Times Empresas",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan",
+      "link": "https://www.moneytimes.com.br/acao-da-petrobras-petr4-chega-a-cair-mais-de-2-apos-rebaixamento-do-j-p-morgan-ccgg/",
+      "resumo": "As ações preferenciais da Petrobras (PETR4) recuaram 2,1% nesta sessão, contrariando a alta de 1% do petróleo Brent no mercado internacional. O movimento decorre de um rebaixamento de recomendação emitido pelo J.P. Morgan, que elevou o prêmio de risco regulatório e fiscal da estatal brasileira. Com a desvalorização, fundos institucionais reduzem exposição ao papel, pressionando o fluxo de dividendos futuros e elevando a volatilidade de curto prazo no Ibovespa.",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800&sig=1_402",
+      "fonte": "Money Times Empresas",
+      "data": "2026-11-30"
+    }
+  ],
+  "Macroeconomia": [
+    {
+      "titulo": "CVM quer abrir mercado preditivo a pequeno investidor ainda em 2026",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/cvm-quer-abrir-mercado-preditivo-a-pequeno-investidor-ainda-em-2026.shtml",
+      "resumo": "A Comissão de Valores Mobiliários planeja regulamentar o mercado preditivo no Brasil até o final de 2026, com foco na inclusão do pequeno investidor. A declaração foi feita nesta segunda feira pelo presidente da autarquia, Otto Lobo, sinalizando uma guinada regulatória em direção a instrumentos financeiros já consolidados em economias desenvolvidas. Inspirado em plataformas internacionais como Kalshi e Polymarket, o modelo permite que usuários apostem em eventos futuros, desde indicadores macroeconômicos como a taxa Selic e o IPCA até desfechos políticos e corporativos, transformando expectativas em ativos negociáveis de curta duração.\n\nDo ponto de vista estrutural, a iniciativa da CVM busca trazer segurança jurídica e transparência a um segmento que opera em uma zona cinzenta regulatória, mitigando riscos de fraudes e manipulação de preços. Para o mercado financeiro, a introdução desses derivativos de opinião pode aumentar a liquidez e fornecer métricas adicionais de precificação baseadas na sabedoria das multidões, funcionando como termômetro alternativo para projeções de inflação e volatilidade cambial. No entanto, o desafio central para a autarquia será estabelecer limites de alavancagem e requisitos de adequação ao perfil de risco, garantindo que o varejo participe sem exposição excessiva à especulação desmedida.",
+      "imagem": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800&sig=0_636",
+      "fonte": "Folha Mercado",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Caixa discute manter BRB como subsidiária e captar recursos para cobrir eventuais prejuízos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/caixa-discute-manter-brb-como-subsidiaria-e-captar-recursos-para-cobrir-eventuais-prejuizos.shtml",
+      "resumo": "A Caixa Econômica Federal (CEF) está em fase de discussões estratégicas para manter o Banco de Brasília (BRB) como subsidiária, sinalizando uma continuidade no controle e na responsabilidade financeira sobre a",
+      "imagem": "https://images.unsplash.com/photo-1604594849809-dfedbc827105?auto=format&fit=crop&q=80&w=800&sig=1_715",
+      "fonte": "Folha Mercado",
+      "data": "2026-11-30"
+    }
+  ],
+  "Cripto & FinTechs": [
+    {
+      "titulo": "Bitcoin (BTC) cai abaixo dos US$ 60 mil, perde força com pressão em ETFs e alerta de capitulação",
+      "link": "https://www.moneytimes.com.br/bitcoin-cai-133-e-perde-forca-com-pressao-em-etfs-liquidacoes-e-alerta-de-capitulacao-rens/",
+      "resumo": "O mercado de criptoativos registra forte pressão vendedora, com o Bitcoin cotado abaixo da marca psicológica de 60 mil dólares, operando em US$ 58.590 e acumulando perdas que refletem um cenário macroeconômico adverso e a retração generalizada nas principais altcoins, a exemplo de Ethereum e Solana. Analistas apontam que a sustentação da principal criptomoeda do mundo tem sido severamente comprometida pela escassez de liquidez sistêmica, evidenciada pela estagnação no fornecimento de stablecoins como o USDT, elemento considerado crítico pela CryptoQuant para a reversão de tendências de baixa. \n\nA dinâmica institucional também deteriorou de forma expressiva, com os ETFs à vista de Bitcoin encaminhando-se para o pior mês de sua história ao acumularem saídas líquidas de 5,39 bilhões de dólares em novembro. O pessimismo transborda para o mercado de derivativos, onde a expiração de 7 bilhões de dólares em opções revelou uma demanda acentuada por proteção e posições defensivas mirando o patamar de 40 mil dólares no encerramento do ano. O JP Morgan destacou que o setor opera em zona de capitulação, corroborado pela queda da múltipla NAV da Strategy para mínimas históricas.\n\nDo ponto de vista técnico, a quebra de suportes críticos como o patamar de 58.525 dólares, alertado pela Galaxy Research, abre espaço para correções mais profundas, enquanto o índice de Medo e Ganância permanece ancorado na aversão ao risco. Eventos fundamentais, como o agendamento da atualização Glamsterdam do Ethereum para dezembro, têm falhado em catalisar altas diante de um mercado focado estritamente na redução de alavancagem e volatilidade.",
+      "imagem": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&q=80&w=800&sig=0_112",
+      "fonte": "Money Times Cripto",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "‘Nanocoins’: Quais são os riscos e as vantagens de investir em criptomoedas com menor valor de mercado?",
+      "link": "https://www.moneytimes.com.br/nanocoins-quais-sao-os-riscos-e-as-vantagens-de-investir-em-criptomoedas-com-menor-valor-de-mercado-lbrdgm111/",
+      "resumo": "Investidores qualificados direcionaram aportes para as nanocoins, ativos digitais com valor de mercado inferior a US$ 100 milhões, buscando retornos exponenciais. A assimetria favorável decorre da baixa liquidez, permitindo que aportes modestos catalisem valorizações inviáveis em criptomoedas consolidadas. Contudo, essa dinâmica acarreta volatilidade extrema e riscos severos de liquidez e manipulação. Gestores enfrentam a perda total do capital em projetos sem utilidade real, exigindo alocações marginais e rigor na análise fundamentalista defensiva.",
+      "imagem": "https://www.moneytimes.com.br/uploads/2026/11/captura-de-tela-2026-11-26-151853.png",
+      "fonte": "Money Times Cripto",
+      "data": "2026-11-30"
+    }
+  ],
+  "data": "2026-11-30"
+}

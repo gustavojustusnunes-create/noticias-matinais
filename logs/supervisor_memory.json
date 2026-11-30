@@ -1682,6 +1682,34 @@
             "texto_original": "O mercado de criptoativos registra um alívio pontual nesta sessão, com o Bitcoin (BTC) operando em alta de 1,19 nas últimas vinte e quatro horas e cotado a 61.609 dólares, impulsionado por um movimento de caça às barganhas após uma sequência recente de perdas. O desempenho positivo reverbera entre as principais altcoins, destacando-se a Solana com ganho de 3,27 a 73,39 dólares, o Ethereum com alta de 1,43 a 1.727,11 dólares e o XRP com valorização de 2,58 a 0,978 dólar. Contudo, a liquidez reduzida em função do feriado de Ação de Graças nos Estados Unidos limita o fôlego da recuperação, mantendo os investidores em estado de cautela diante de patamares técnicos frágeles e do risco de testes na região de suporte dos 60.000 dólares.\n\nApesar da alta diária, o cenário estrutural permanece pressionado por fortes ventos contrários institucionais e macroeconômicos. Os fundos negociados em bolsa de bitcoin à vista caminham para o pior mês de sua história, acumulando saídas líquidas de 5,39 bilhões de dólares em novembro, o que evidencia uma intensa pressão vendedora. No front analítico, o JPMorgan apontou para um processo de capitulação do ativo, lastreado na queda recorde do múltiplo de valor patrimonial líquido da Strategy, enquanto a Galaxy Research revisou sua tese anterior e alertou para riscos de desvalorizações mais profundas caso a criptomoeda perca o suporte crítico de 58.525 dólares.\n\nDo ponto de vista técnico e de sentimento, o mercado exibe sinais evidentes de estresse. O bitcoin lida com uma formação gráfica de cruz da morte, classificada como baixista, enquanto o índice de força relativa permanece em zona de fraqueza. Paralelamente, o índice de Medo e Ganância persiste em território de aversão ao risco, refletindo a cautela com a política de juros nos Estados Unidos e a menor disposição institucional para novas posições compradas no curto prazo.",
             "motivo_falha": "O texto original estava superdimensionado com 303 palavras, violando o teto regulamentar de 90 palavras, além de apresentar prolixidade técnica que diluía a objetividade da análise econômica.",
             "correcao_aplicada": "O Bitcoin avançou 1,19% para a faixa de US$ 61,6 mil nesta quinta-feira, impulsionado por compras po..."
+        },
+        {
+            "data": "2026-11-30T21:43:33.828733",
+            "tema": "Mercado & Bolsa",
+            "texto_original": "O Ibovespa encerrou novembro com uma valorização acumulada de 6,21%, atingindo 178.348,24 pontos e registrando a maior alta mensal desde janeiro. O",
+            "motivo_falha": "O texto original estava subdimensionado com apenas 22 palavras, violando o limite mínimo obrigatório de 60 palavras, além de terminar sem ponto final e carecer do desdobramento crítico completo.",
+            "correcao_aplicada": "O Ibovespa encerrou novembro com uma valorização acumulada de 6,21%, atingindo 178.348,24 pontos e r..."
+        },
+        {
+            "data": "2026-11-30T21:44:03.299537",
+            "tema": "Mercado & Bolsa",
+            "texto_original": "O mercado brasileiro encerrou novembro em modo rali, revertendo semanas de pressão, impulsionado pela indicação de Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027. O",
+            "motivo_falha": "O texto original estava subdimensionado com apenas 29 palavras, violando o limite mínimo obrigatório de 60 palavras, além de terminar sem ponto final e carecer da estrutura analítica de três passos do padrão The Economist.",
+            "correcao_aplicada": "O mercado brasileiro encerrou novembro em forte rali, com o Ibovespa avançando 12,5% e o dólar caind..."
+        },
+        {
+            "data": "2026-11-30T21:45:32.209234",
+            "tema": "Empresas & Negócios",
+            "texto_original": "As ações da Petrobras (PETR3; PETR4) registraram queda de mais de 2% no último pregão de novembro, contrariando o avanço do Ibovespa e a alta do petróleo Brent. A",
+            "motivo_falha": "O texto original estava subdimensionado com apenas 27 palavras, violando o limite mínimo obrigatório de 60 palavras, além de terminar sem ponto final e carecer da estrutura analítica de três passos do padrão The Economist.",
+            "correcao_aplicada": "As ações preferenciais da Petrobras (PETR4) recuaram 2,1% nesta sessão, contrariando a alta de 1% do..."
+        },
+        {
+            "data": "2026-11-30T21:48:39.786379",
+            "tema": "Cripto & FinTechs",
+            "texto_original": "O apetite por retornos exponenciais no mercado de criptoativos tem direcionado a atenção de investidores qualificados para as chamadas nanocoins, ativos digitais com valor de mercado inferior a cem milhões de dólares. A premissa analítica por trás desse segmento reside no conceito de market cap, calculado pela multiplicação do preço unitário pela oferta circulante. Enquanto ativos consolidados como o bitcoin exigem influxos massivos de capital da ordem de trilhões de dólares para dobrar de preço, projetos de menor capitalização apresentam assimetria favorável. Devido à baixa liquidez e à menor base de capital inicial, aportes modestos podem catalisar valorizações expressivas, viabilizando retornos percentuais inviáveis em ativos de grande capitalização no curto prazo.\n\nEm contrapartida, essa assimetria de alta carrega riscos operacionais e de mercado desproporcionais, exigindo alocações estritamente marginais no portfólio. As nanocoins enfrentam volatilidade extrema, vulnerabilidade a manipulações de preço e riscos severos de liquidez, fatores que podem resultar na perda total do capital investido caso o projeto não obtenha tração ou utilidade real. O contexto macroeconômico atual, marcado por seletividade de risco por parte dos investidores institucionais, torna a governança e a solidez técnica desses projetos ainda mais críticas. Para executivos e gestores, a exposição a esse nicho demanda rigor na análise fundamentalista, priorizando a gestão de risco e a diversificação defensiva em detrimento de apostas especulativas desprovidas de respaldo econômico.",
+            "motivo_falha": "O texto original excedia o limite máximo de 90 palavras e precisava ser condensado para atender rigorosamente ao padrão The Economist de três passos.",
+            "correcao_aplicada": "Investidores qualificados direcionaram aportes para as nanocoins, ativos digitais com valor de merca..."
         }
     ],
     "ultima_edicao_instagram": "2026-11-18"
