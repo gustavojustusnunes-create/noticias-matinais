@@ -1,6 +1,6 @@
 {
-    "timestamp_scan": "2026-11-29T21:37:42.166991-03:00",
-    "data_hoje": "2026-11-29",
+    "timestamp_scan": "2026-11-30T19:49:59.666545-03:00",
+    "data_hoje": "2026-11-30",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
     "auto_recuperacoes": [],
@@ -8,37 +8,38 @@
         "journal": {
             "nome": "All News Journal (Edição Diária)",
             "status": "ONLINE",
-            "detalhe": "Edição publicada com sucesso (2 notícias).",
-            "ultima_edicao": "2026-11-29",
+            "detalhe": "Edição publicada com sucesso (4 notícias).",
+            "ultima_edicao": "2026-11-30",
             "horario_previsto": "05:20 BRT",
-            "total_itens": 2
+            "total_itens": 4
         },
         "finance": {
             "nome": "All News Finance",
-            "status": "WEEKEND_REST",
-            "detalhe": "Mercados fechados aos fins de semana.",
-            "ultima_edicao": "Segunda-feira",
-            "horario_previsto": "Seg-Sex às 05:25"
+            "status": "ONLINE",
+            "detalhe": "Edição de mercado publicada (0 análises).",
+            "ultima_edicao": "2026-11-30",
+            "horario_previsto": "05:25 BRT",
+            "total_itens": 0
         },
         "instagram": {
             "nome": "Instagram Daily Posts",
             "status": "PENDING",
-            "detalhe": "Ainda não postou a edição de hoje (2026-11-29).",
+            "detalhe": "Ainda não postou a edição de hoje (2026-11-30).",
             "ultima_edicao": "2026-11-18",
             "horario_previsto": "09:15 BRT"
         },
         "supervisor": {
             "nome": "AI Quality Supervisor",
             "status": "ONLINE",
-            "detalhe": "Auditoria cognitiva ativa. 233 lições de aprendizado acumuladas.",
-            "licoes_aprendidas": 233,
+            "detalhe": "Auditoria cognitiva ativa. 237 lições de aprendizado acumuladas.",
+            "licoes_aprendidas": 237,
             "fotos_rastreadas": 50
         },
         "watchdog": {
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-11-29 21:37 BRT",
+            "ultimo_scan": "2026-11-30 19:49 BRT",
             "incidentes_abertos": 0
         }
     }
