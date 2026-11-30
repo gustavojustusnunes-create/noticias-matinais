@@ -1,0 +1,36 @@
+{
+ "data": "2026-11-30",
+ "data_extenso": "Segunda-feira, 30 de Novembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Petróleo: Queda de 20% em Novembro Reflete Incerteza Opep+ e Demanda",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Petróleo: Queda de 20% em Novembro Reflete Incerteza Opep+ e Demanda",
+    "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-30112026/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/04/Guerra-Petroleo.jpg",
+    "resumo": "O petróleo Brent e WTI registraram uma queda de quase 20% em novembro, fechando o mês com perdas acentuadas. A desvalorização reflete temores persistentes sobre a demanda global e a crescente incerteza na Opep+, agravada pela possível saída do Iraque e a falta de um roteiro claro para 2027. Consumidores e setores de transporte ganham com preços menores, enquanto produtores enfrentam pressão; a instabilidade da Opep+ e as tensas relações geopolíticas no Oriente Médio permanecem como riscos críticos a monitorar."
+   },
+   {
+    "titulo": "Juros futuros caem: Trabuco e emprego fraco sinalizam desaceleração.",
+    "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-voltam-a-cair-sob-influencia-de-efeito-trabuco-e-dados-de-emprego/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/04/juros.png",
+    "resumo": "As taxas dos DIs de 2028 e 2035 recuaram 11 e 5 pontos-base, respectivamente, pela sexta sessão, após o Brasil gerar apenas 3.271 vagas formais em outubro. A indicação de Trabuco para a Fazenda, aliada à desaceleração do mercado de trabalho e queda de 0,58% no salário médio, sinaliza menor pressão inflacionária. Tal cenário beneficia o governo com menor custo de dívida, mas acentua o risco de recessão, pressionando o Banco Central a não elevar juros e impactando o PIB de 2027."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Anthropic freia IA: Moratória e adiamento para segurança",
+    "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/anthropic-cria-periodo-de-espera-para-evitar-que-ias-acelerem-o-proprio-desenvolvimento/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/anthropic-7.jpg",
+    "resumo": "A Anthropic instituiu uma moratória de 14 dias para o uso de modelos avançados em autoaperfeiçoamento e postergou o pré-treinamento de seu próximo modelo de fronteira por seis semanas. A decisão visa conter o risco de autoaperfeiçoamento recursivo (RSI) e elevar padrões de segurança, realocando mais de 100 engenheiros para alinhamento e proteção. A indústria ganha um precedente para governança interna, mas a Anthropic enfrenta potencial desvantagem competitiva, com o risco imediato sendo a adesão regulatória e o ritmo de inovação."
+   },
+   {
+    "titulo": "Google avança com busca proativa de IA: Monetização e privacidade em foco",
+    "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/nova-busca-do-google-podera-enviar-e-mails-e-fazer-compras-por-voce/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/11/ai-mode.jpg",
+    "resumo": "O Google planeja transformar seu buscador em um \"agente pessoal de conhecimento\" proativo até 2027, capaz de executar tarefas como enviar e-mails e fazer compras. Esta estratégia surge sob pressão de rivais de IA e após uma queda de 10% nas ações da Alphabet, buscando unificar produtos e monetizar consultas que ainda não geram receita no ritmo tradicional. O risco imediato reside na privacidade de dados do usuário e na potencial desintermediação da web aberta, enquanto o Google busca reter sua dominância no mercado de busca."
+   }
+  ]
+ }
+}
