@@ -105,5 +105,19 @@
       "PF prende namorada de “Chico Trader”, investigado por esquema de R$ 600 milhões"
     ],
     "timestamp": "2026-11-21T13:15:30.988173-03:00"
+  },
+  {
+    "data": "2026-12-02",
+    "caderno": "Macroeconomia & Mercados",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 7 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 3.5/10.",
+    "exemplos_descartados": [
+      "Análise – O segredo de Buffett nos investimentos: saber como e quando mudar de ideia",
+      "Como investir como Warren Buffett: 5 lições do maior investidor de todos os tempos",
+      "Buffett usava cupom no McDonald’s e nunca trocou sua casa de 1958 por uma mansão",
+      "“Warren era único”: de Tim Cook a Bill Gates, líderes homenageiam Buffett",
+      "“Nunca parou de aprender e ensinar”: sucessor de Buffett publica carta de despedida"
+    ],
+    "timestamp": "2026-12-02T02:54:27.310841-03:00"
   }
 ]

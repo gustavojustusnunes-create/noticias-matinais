@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-02",
+  "data_extenso": "Quarta-feira, 2 de Dezembro de 2026",
+  "manchete": "Amazon lança modelo Ergo e amplia infraestrutura de silício",
+  "arquivo_html": "2026-12-02.html"
+ },
+ {
   "data": "2026-11-30",
   "data_extenso": "Segunda-feira, 30 de Novembro de 2026",
   "manchete": "Petróleo: Queda de 20% em Novembro Reflete Incerteza Opep+ e Demanda",
@@ -352,11 +358,5 @@
   "data_extenso": "Sábado, 3 de Outubro de 2026",
   "manchete": "Protestos liderados pela geração Z contra cadastro eleitoral da Índia terminam com detenções",
   "arquivo_html": "2026-10-03.html"
- },
- {
-  "data": "2026-10-02",
-  "data_extenso": "Sexta-feira, 2 de Outubro de 2026",
-  "manchete": "América Latina vê influência da China  mais positiva que a dos EUA pela 1ª vez, diz pesquisa",
-  "arquivo_html": "2026-10-02.html"
  }
 ]
