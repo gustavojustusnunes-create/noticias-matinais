@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-03",
+  "data_extenso": "Quinta-feira, 3 de Dezembro de 2026",
+  "manchete": "PIB brasileiro recua 0,4% e inflação pressiona trajetória da Selic",
+  "arquivo_html": "2026-12-03.html"
+ },
+ {
   "data": "2026-12-02",
   "data_extenso": "Quarta-feira, 2 de Dezembro de 2026",
   "manchete": "Amazon lança modelo Ergo e amplia infraestrutura de silício",
@@ -352,11 +358,5 @@
   "data_extenso": "Domingo, 4 de Outubro de 2026",
   "manchete": "'Eleição vai definir futuro da América Latina': imprensa internacional repercute eleição presidencial no Brasil",
   "arquivo_html": "2026-10-04.html"
- },
- {
-  "data": "2026-10-03",
-  "data_extenso": "Sábado, 3 de Outubro de 2026",
-  "manchete": "Protestos liderados pela geração Z contra cadastro eleitoral da Índia terminam com detenções",
-  "arquivo_html": "2026-10-03.html"
  }
 ]

@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-03",
+ "data_extenso": "Quinta-feira, 3 de Dezembro de 2026",
+ "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
+ "manchete": "PIB brasileiro recua 0,4% e inflação pressiona trajetória da Selic",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "PIB brasileiro recua 0,4% e inflação pressiona trajetória da Selic",
+    "link": "https://www.infomoney.com.br/onde-investir/pib-inflacao-selic-2027-xp-asa/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Caio-Megale-e-Jeferson-Bittencourt-·-PIB-e-Selic-·-1200-×-675.png?fit=1200%2C675&quality=70&strip=all",
+    "resumo": "O Produto Interno Bruto brasileiro encolheu 0,4% no terceiro trimestre de 2026, interrompendo cinco anos sem retração e derrubando o país para a 47ª posição global em crescimento. O recuo foi disseminado nos serviços e no consumo das famílias, refletindo o aperto monetário necessário para conter a inflação persistente. Investidores corporativos enfrentam margens comprimidas pelo custo de capital elevado, enquanto o mercado revisa para baixo as projeções de expansão para o próximo ano."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Modelos da OpenAI Superam Teste de Ciberataque em Horas",
+    "link": "https://olhardigital.com.br/2026/12/02/seguranca/ias-da-openai-superam-teste-dificil-do-aisi-em-ciberseguranca/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca.jpg",
+    "resumo": "Os modelos GPT-6 Astra e GPT-6.2 Astra da OpenAI concluíram em pouco mais de cinco horas um teste de ciberataque simulado pelo AI Security Institute, cuja preparação exigiu cinco meses de planejamento. Essa velocidade de execução evidencia a rápida aceleração tecnológica na capacidade ofensiva de sistemas autônomos em ambientes digitais controlados. O avanço pressiona governos e corporações a acelerarem investimentos em defesas cibernéticas automatizadas para conter riscos iminentes de invasões sem supervisão humana."
+   },
+   {
+    "titulo": "OpenAI expande agentes autônomos Dots para assinantes globais",
+    "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/openai-libera-agentes-pessoais-do-chatgpt-para-mais-assinantes-veja-novidades/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/09/openai_dots-e1795552993524.png",
+    "resumo": "A OpenAI liberou nesta quarta-feira (2) os agentes autônomos Dots para assinantes dos planos Plus, Enterprise e usuários na Europa. A expansão responde à necessidade de monetizar a infraestrutura computacional dos modelos de fronteira, integrando assistentes diretamente em sistemas móveis e carteiras digitais. O movimento pressiona rivais tradicionais de software, enquanto o risco imediato reside na segurança de transações financeiras autônomas autorizadas por inteligência artificial."
+   }
+  ],
+  "Ciência & Inovação": [
+   {
+    "titulo": "USP e Google criam método para suprimir alucinações em IAs",
+    "link": "https://agencia.fapesp.br/metodo-ajusta-o-comportamento-de-ias-sem-exigir-novo-treinamento/59740",
+    "imagem": "https://agencia.fapesp.br/files/post/59740.jpg",
+    "resumo": "Pesquisadores da USP e do Google desenvolveram uma técnica para ajustar o comportamento de modelos de linguagem sem a necessidade de retreinamento completo. O método suprime respostas imprecisas e tendências de bajulação ao modificar parâmetros internos específicos, preservando a capacidade geral de processamento. A inovação reduz custos computacionais para desenvolvedores, mas impõe desafios de governança sobre quais vieses devem ser eliminados comercialmente."
+   }
+  ]
+ }
+}
