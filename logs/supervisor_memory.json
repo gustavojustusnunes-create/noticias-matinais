@@ -1,8 +1,5 @@
 {
     "imagens_recentes": [
-        "https://www.infomoney.com.br/wp-content/uploads/2024/12/PIB.jpg",
-        "https://olhardigital.com.br/wp-content/uploads/2026/11/moonshot-ai.jpg",
-        "https://www.infomoney.com.br/wp-content/uploads/2026/09/ChatGPT-Image-25-de-set.-de-2026-09_58_24.jpg?fit=1672%2C941&quality=70&strip=all",
         "https://olhardigital.com.br/wp-content/uploads/2026/11/chip-nvidia.jpg",
         "https://www.infomoney.com.br/wp-content/uploads/2026/09/pix-antifraude.jpg",
         "https://www.infomoney.com.br/wp-content/uploads/2026/09/ChatGPT-Image-17-de-set.-de-2026-15_37_31.jpg?fit=1672%2C941&quality=70&strip=all",
@@ -49,7 +46,10 @@
         "https://olhardigital.com.br/wp-content/uploads/2026/11/reconhecimento-facial.jpg",
         "https://www.infomoney.com.br/wp-content/uploads/2026/04/Guerra-Petroleo.jpg",
         "https://olhardigital.com.br/wp-content/uploads/2026/11/anthropic-7.jpg",
-        "https://olhardigital.com.br/wp-content/uploads/2026/12/amazon-ia.jpg"
+        "https://olhardigital.com.br/wp-content/uploads/2026/12/amazon-ia.jpg",
+        "https://www.infomoney.com.br/wp-content/uploads/2026/12/Caio-Megale-e-Jeferson-Bittencourt-·-PIB-e-Selic-·-1200-×-675.png?fit=1200%2C675&quality=70&strip=all",
+        "https://olhardigital.com.br/wp-content/uploads/2026/12/seguranca.jpg",
+        "https://agencia.fapesp.br/files/post/59740.jpg"
     ],
     "erros": [
         {
