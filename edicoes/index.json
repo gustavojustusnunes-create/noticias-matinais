@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-04",
+  "data_extenso": "Sexta-feira, 4 de Dezembro de 2026",
+  "manchete": "Payroll fraco nos EUA não impede alta de juros",
+  "arquivo_html": "2026-12-04.html"
+ },
+ {
   "data": "2026-12-03",
   "data_extenso": "Quinta-feira, 3 de Dezembro de 2026",
   "manchete": "PIB brasileiro recua 0,4% e inflação pressiona trajetória da Selic",
@@ -352,11 +358,5 @@
   "data_extenso": "Segunda-feira, 5 de Outubro de 2026",
   "manchete": "Trump culpa ataques da Ucrânia à Rússia por alta dos preços do petróleo",
   "arquivo_html": "2026-10-05.html"
- },
- {
-  "data": "2026-10-04",
-  "data_extenso": "Domingo, 4 de Outubro de 2026",
-  "manchete": "'Eleição vai definir futuro da América Latina': imprensa internacional repercute eleição presidencial no Brasil",
-  "arquivo_html": "2026-10-04.html"
  }
 ]

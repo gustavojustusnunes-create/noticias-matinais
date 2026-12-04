@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-04",
+ "data_extenso": "Sexta-feira, 4 de Dezembro de 2026",
+ "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
+ "manchete": "Payroll fraco nos EUA não impede alta de juros",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Payroll fraco nos EUA não impede alta de juros",
+    "link": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Payroll.jpg",
+    "resumo": "A economia americana eliminou seis mil vagas em novembro, enquanto a taxa de desemprego recuou para 4,0% devido à queda na taxa de participação para 61,8%. A inflação persistente de 3,8% e o avanço salarial contido em 3,0% em doze meses consolidam a expectativa de que o Federal Reserve elevará a taxa básica de juros em vinte e cinco pontos-base. Investidores globais absorvem o aperto monetário enquanto monitoram a perda de poder de compra e a desaceleração da atividade."
+   },
+   {
+    "titulo": "Dólar oscila entre dados fracos nos EUA e ruído fiscal",
+    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-18-125421.png",
+    "resumo": "O dólar operou em forte volatilidade após o Departamento do Trabalho dos Estados Unidos registrar perda de seis mil vagas em novembro. O resultado fragiliza as projeções para a extensão do ciclo de aperto monetário do Federal Reserve e pressiona as curvas globais de rendimento. No cenário doméstico, o impasse fiscal em torno do arcabouço fiscal impulsionou a cotação a R$ 5,68. Investidores estrangeiros agora monitoram a liquidez cambial e o risco de insolvência soberana brasileira."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "OpenAI Fica Vinte Por Cento Abaixo da Meta Trimestral de Receita",
+    "link": "https://olhardigital.com.br/2026/12/04/pro/openai-fica-quase-20-abaixo-da-meta-de-receita-no-fim-de-ano/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_dinheiro.jpg",
+    "resumo": "A OpenAI registrou receita anualizada de cinquenta bilhões de dólares em novembro, ficando quase vinte por cento abaixo da projeção interna para o quarto trimestre. A desaceleração decorre da recepção fria ao modelo GPT-6.2 e do avanço agressivo da rival Anthropic no segmento corporativo. O revés pressiona a saúde financeira da empresa frente a compromissos de setecentos e cinquenta bilhões de dólares em infraestrutura computacional até o fim da década, ameaçando sua planejada abertura de capital."
+   }
+  ]
+ }
+}
