@@ -1,0 +1,22 @@
+{
+ "data": "2026-12-05",
+ "data_extenso": "Sábado, 5 de Dezembro de 2026",
+ "editorial": "Uma curadoria exclusiva com os temas que mais importam para você hoje.",
+ "manchete": "Hackers chineses utilizam IA para invadir sistemas de agências americanas",
+ "cadernos": {
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Hackers chineses utilizam IA para invadir sistemas de agências americanas",
+    "link": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2023/08/Hackers-EUA-China-1.jpg",
+    "resumo": "Grupos ligados ao governo chinês utilizaram a ferramenta de inteligência artificial Artex para invadir sistemas de órgãos norte-americanos, incluindo CIA, FBI e o Departamento de Agricultura. Lançado em julho de 2026, o software automatiza o reconhecimento de redes e a exploração de falhas, reduzindo o tempo de invasão para minutos. O episódio expõe a vulnerabilidade de infraestruturas estatais frente à automação cibernética ofensiva, elevando o risco operacional para agências de inteligência e telecomunicações."
+   },
+   {
+    "titulo": "Bill Gates propõe regulação imediata contra riscos biológicos e cibernéticos da IA",
+    "link": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/bill-gates-alerta-que-ia-pode-facilitar-ataques-bioterroristas/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/bill_gates.jpg",
+    "resumo": "Em carta aberta ao Congresso dos Estados Unidos, Bill Gates propôs sete medidas legislativas prioritárias para conter riscos de bioterrorismo e ciberataques impulsionados por inteligência artificial. O alerta evidencia a assimetria gerada por agentes autônomos ofensivos, cuja capacidade de explorar falhas e sintetizar patógenos supera os ciclos convencionais de defesa cibernética e biológica. Para desenvolvedores de modelos de fronteira, a pressão antecipa mandatos rígidos de auditoria, delimitando quem absorverá os custos da blindagem contra o uso hostil de algoritmos avançados."
+   }
+  ]
+ }
+}

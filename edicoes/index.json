@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-05",
+  "data_extenso": "Sábado, 5 de Dezembro de 2026",
+  "manchete": "Hackers chineses utilizam IA para invadir sistemas de agências americanas",
+  "arquivo_html": "2026-12-05.html"
+ },
+ {
   "data": "2026-12-04",
   "data_extenso": "Sexta-feira, 4 de Dezembro de 2026",
   "manchete": "Payroll fraco nos EUA não impede alta de juros",
@@ -352,11 +358,5 @@
   "data_extenso": "Terça-feira, 6 de Outubro de 2026",
   "manchete": "Primeiro-ministro da França condena violência em protestos estudantis; 250 mil estão nas ruas",
   "arquivo_html": "2026-10-06.html"
- },
- {
-  "data": "2026-10-05",
-  "data_extenso": "Segunda-feira, 5 de Outubro de 2026",
-  "manchete": "Trump culpa ataques da Ucrânia à Rússia por alta dos preços do petróleo",
-  "arquivo_html": "2026-10-05.html"
  }
 ]
