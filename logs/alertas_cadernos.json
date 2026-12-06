@@ -133,5 +133,17 @@
       "“Volto à tarde para levar meu galego para casa”, diz Michelle sobre alta de Bolsonaro"
     ],
     "timestamp": "2026-12-05T14:22:52.147425-03:00"
+  },
+  {
+    "data": "2026-12-06",
+    "caderno": "Macroeconomia & Mercados",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 3 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 5.0/10.",
+    "exemplos_descartados": [
+      "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
+      "Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA",
+      "Ceia de Natal 2026: veja o que ficou mais caro e o que está mais em conta"
+    ],
+    "timestamp": "2026-12-06T14:19:08.765184-03:00"
   }
 ]

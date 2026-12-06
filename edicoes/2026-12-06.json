@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-06",
+ "data_extenso": "Domingo, 6 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Soberania de dados e governança limitam expansão corporativa da IA",
+ "cadernos": {
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Soberania de dados e governança limitam expansão corporativa da IA",
+    "link": "https://olhardigital.com.br/2026/12/06/inteligencia-artificial/alem-dos-modelos-o-papel-da-soberania-de-dados-na-adocao-da-ia-pelas-empresas/",
+    "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/09/automacao-processos.jpg",
+    "resumo": "Apenas 25% das empresas escalaram ao menos 40% de seus projetos-piloto de inteligência artificial para uso efetivo, segundo levantamento da Deloitte de 2026 com 3.235 líderes. Esse gargalo operacional decorre da exigência corporativa por controle de acesso e auditoria, com 62% dos executivos apontando segurança como principal barreira na McKinsey. Corporações com governança automatizada operam dezesseis vezes mais agentes, enquanto dados dispersos em contas individuais impedem a retenção de conhecimento estratégico e a soberania tecnológica."
+   }
+  ]
+ }
+}
