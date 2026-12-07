@@ -1,15 +1,29 @@
 {
- "data": "2026-12-06",
- "data_extenso": "Domingo, 6 de Dezembro de 2026",
- "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
- "manchete": "Soberania de dados e governança limitam expansão corporativa da IA",
+ "data": "2026-12-07",
+ "data_extenso": "Segunda-feira, 7 de Dezembro de 2026",
+ "editorial": "Sua dose diária de informação essencial, direto ao ponto.",
+ "manchete": "Proposta de elevação da CSLL derruba ações de grandes bancos",
  "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Proposta de elevação da CSLL derruba ações de grandes bancos",
+    "link": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/11/banco_bradesco_012.webp",
+    "resumo": "O governo propôs elevar a CSLL dos bancos de 20% para 25%, elevando a tributação nominal sobre lucros para 50% e derrubando os papéis de Itaú, Bradesco e Banco do Brasil na sessão. A medida integra o ajuste fiscal para ampliar a arrecadação federal por meio da taxação do setor financeiro. Acionistas absorvem a redução estimada de nove por cento nos lucros líquidos, enquanto o risco imediato reside na retração da oferta de crédito e na queda contínua do Ibovespa."
+   },
+   {
+    "titulo": "Taxas dos DIs sobem após recepção cética a pacote fiscal",
+    "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/04/juros.png",
+    "resumo": "As taxas dos contratos de Depósito Interfinanceiro fecharam em alta após o governo detalhar um pacote fiscal de quatrocentos bilhões de reais até 2030. A proposta combina limitação de despesas e elevação de arrecadação, incluindo aumento da CSLL para bancos e tributação da renda agrícola. Investidores penalizaram os ativos por julgarem o teto de despesas e os gatilhos insuficientes para conter o avanço da dívida pública, elevando o prêmio de risco nas curvas de juros futuros."
+   }
+  ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Soberania de dados e governança limitam expansão corporativa da IA",
-    "link": "https://olhardigital.com.br/2026/12/06/inteligencia-artificial/alem-dos-modelos-o-papel-da-soberania-de-dados-na-adocao-da-ia-pelas-empresas/",
-    "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/09/automacao-processos.jpg",
-    "resumo": "Apenas 25% das empresas escalaram ao menos 40% de seus projetos-piloto de inteligência artificial para uso efetivo, segundo levantamento da Deloitte de 2026 com 3.235 líderes. Esse gargalo operacional decorre da exigência corporativa por controle de acesso e auditoria, com 62% dos executivos apontando segurança como principal barreira na McKinsey. Corporações com governança automatizada operam dezesseis vezes mais agentes, enquanto dados dispersos em contas individuais impedem a retenção de conhecimento estratégico e a soberania tecnológica."
+    "titulo": "América Latina atrai investimentos bilionários em data centers",
+    "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/por-que-a-america-latina-virou-destino-de-grandes-data-centers/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/data-center.jpg",
+    "resumo": "A chinesa ByteDance constrói um complexo de US$ 40 bilhões no Ceará, liderando uma onda de expansão de data centers na América Latina que cresceu 41% no último ano. A escassez energética e a resistência regulatória nos Estados Unidos e na Europa redirecionam o capital para regiões com abundância de matriz hidrelétrica e terras disponíveis. Desenvolvedores de inteligência artificial como Google, Amazon e OpenAI ganham infraestrutura barata, enquanto governos locais enfrentam o risco de pressão sobre recursos naturais."
    }
   ]
  }
