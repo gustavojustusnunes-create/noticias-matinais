@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-08",
+  "data_extenso": "Terça-feira, 8 de Dezembro de 2026",
+  "manchete": "Dólar avança a R$ 5,72 com desconfiança sobre pacote fiscal",
+  "arquivo_html": "2026-12-08.html"
+ },
+ {
   "data": "2026-12-07",
   "data_extenso": "Segunda-feira, 7 de Dezembro de 2026",
   "manchete": "Proposta de elevação da CSLL derruba ações de grandes bancos",
@@ -352,11 +358,5 @@
   "data_extenso": "Sexta-feira, 9 de Outubro de 2026",
   "manchete": "Subsídio a Combustíveis: R$ 7,5 Bilhões e o Dilema Fiscal Brasileiro",
   "arquivo_html": "2026-10-09.html"
- },
- {
-  "data": "2026-10-08",
-  "data_extenso": "Quinta-feira, 8 de Outubro de 2026",
-  "manchete": "Pressões inflacionárias e de liquidez impactam Wall Street",
-  "arquivo_html": "2026-10-08.html"
  }
 ]
