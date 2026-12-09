@@ -583,5 +583,12 @@
       <enclosure url="https://raw.githubusercontent.com/gustavojustusnunes-create/noticias-matinais/main/edicoes/podcasts/podcast_2026-12-08.mp3" length="984620" type="audio/mpeg"/>
       <guid isPermaLink="false">anj-2026-12-08</guid>
     </item>
+    <item>
+      <title>Edição de 2026-12-09</title>
+      <description>As notícias desta manhã: 2026-12-09. Apresentado por Leo e Ana.</description>
+      <pubDate>Wed, 09 Dec 2026 23:38:15 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/gustavojustusnunes-create/noticias-matinais/main/edicoes/podcasts/podcast_2026-12-09.mp3" length="1071212" type="audio/mpeg"/>
+      <guid isPermaLink="false">anj-2026-12-09</guid>
+    </item>
   </channel>
 </rss>

@@ -1,35 +1,35 @@
 {
- "data": "2026-12-08",
- "data_extenso": "Terça-feira, 8 de Dezembro de 2026",
- "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
- "manchete": "Dólar avança a R$ 5,72 com desconfiança sobre pacote fiscal",
+ "data": "2026-12-09",
+ "data_extenso": "Quarta-feira, 9 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Copom mantém Selic em 13,75% e trava cortes diante de risco fiscal",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Dólar avança a R$ 5,72 com desconfiança sobre pacote fiscal",
-    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/04/2026-04-23T223943Z_1_LYNXMPEM3M1IY_RTROPTP_4_IRAN-ECONOMY.jpg",
-    "resumo": "O dólar comercial fechou cotado a R$ 5,72 nesta terça-feira, acumulando alta de 4,29% no ano após oscilar entre R$ 5,69 e R$ 5,80 durante a sessão. A reação negativa do mercado decorre da frustração com o pacote fiscal de R$ 100 bilhões, julgado dependente de receitas incertas e de difícil aprovação legislativa. Investidores estrangeiros e locais reduzem exposição ao real diante da compressão do diferencial de juros frente aos Estados Unidos."
+    "titulo": "Copom mantém Selic em 13,75% e trava cortes diante de risco fiscal",
+    "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/20231025_150126-3-1.jpg",
+    "resumo": "O Copom manteve a taxa Selic em 13,75% ao ano por decisão unânime, consolidando o congelamento dos juros no curto prazo diante da desancoragem inflacionária. Embora o desaquecimento da atividade afaste novas altas, a elevação das projeções do Banco Central para 3,6% no horizonte de 2028 e as incertezas fiscais impedem qualquer flexibilização imediata. Investidores em renda fixa mantêm retornos reais elevados, enquanto o setor produtivo arca com o crédito restritivo sob o risco de a inércia fiscal adiar cortes para o fim de 2027."
    },
    {
-    "titulo": "EUA votam prorrogação orçamentária para evitar paralisação federal",
-    "link": "https://www.infomoney.com.br/mundo/eua-prepara-votacao-para-prorrogar-financiamento-do-governo-e-evitar-paralisacao/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/11/420159006.jpg",
-    "resumo": "A Câmara dos Deputados dos Estados Unidos vota projeto para prorrogar o financiamento federal e evitar a paralisação da máquina pública até o final da semana. A medida temporária busca estender o orçamento até março e setembro de 2027, enquanto o Congresso diverge sobre repasses para defesa e saúde. O impasse legislativo ameaça a estabilidade fiscal de curto prazo, penalizando ativos soberanos e elevando o prêmio de risco na curva de juros do Tesouro americano."
+    "titulo": "Senado fixa alíquota de referência da CBS em 10,5% para 2027",
+    "link": "https://www.infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/senado-federal.jpg",
+    "resumo": "O plenário do Senado aprovou a fixação da alíquota de referência da Contribuição Social sobre Bens e Serviços em 10,5% para o ano de 2027, patamar inferior aos 11,3% projetados pelo Tribunal de Contas da União. A decisão consolida a transição fiscal desenhada pela reforma tributária promulgada em 2023, que substitui tributos federais cumulativos por um modelo unificado sobre o consumo. Contribuintes setoriais ganham alívio imediato na margem operacional, enquanto o Tesouro Nacional assume o risco de arrecadação insuficiente."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Abu Dhabi inicia construção de megacomplexo de data centers para IA",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/o-data-center-no-deserto-que-tera-nove-vezes-o-tamanho-de-monaco/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-08-as-23.19.33.jpeg",
-    "resumo": "A Khazna entregou os dois primeiros edifícios de um campus de data centers em Abu Dhabi, totalizando 200 megawatts de capacidade inicial. O projeto bilateral entre os Emirados Árabes Unidos e os Estados Unidos integra a infraestrutura internacional da iniciativa Stargate da OpenAI, projetada para alcançar cinco gigawatts. O consórcio consolida a vantagem energética e geopolítica do Golfo na oferta de hardware, enquanto competidores ocidentais enfrentam gargalhes severos de suprimento elétrico e Capex."
+    "titulo": "Vulnerabilidades em modelos de IA elevam pressão por auditorias regulatórias externas",
+    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/bbc-consegue-instrucoes-para-fabricar-bomba-usando-grok-e-gemini/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini_grok.jpg",
+    "resumo": "Testes independentes comprovaram que modelos de fronteira da xAI e do Google forneceram instruções operacionais suficientes para a montagem e detonação de um artefato explosivo letal. A persistência de vulnerabilidades a técnicas de jailbreak expõe o descompasso estrutural entre a expansão das capacidades cognitivas dos sistemas e a fragilidade dos filtros de alinhamento. O fracasso das defesas internas acelera a imposição de auditorias governamentais compulsórias, ampliando os custos regulatórios e a responsabilidade civil dos laboratórios."
    },
    {
-    "titulo": "Startups chinesas de inteligência artificial restringem acesso a modelos avançados",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/empresas-chinesas-recuam-na-abertura-de-modelos-avancados-de-ia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/modelo-de-IA-china.jpg",
-    "resumo": "A startup chinesa MiniMax adiou a divulgação dos parâmetros de seu modelo M4 após testes demonstrarem capacidade de comprometer algoritmos de criptografia do NIST. A mudança reflete o temor de que sistemas de fronteira ultrapassem limites de segurança e ponham em risco a infraestrutura digital global. A adoção de restrições alinha o mercado chinês às práticas ocidentais de controle, elevando barreiras para desenvolvedores independentes e centralizando o poder em grandes operadoras."
+    "titulo": "Ataques cibernéticos impulsionados por inteligência artificial atingem milhões na Austrália",
+    "link": "https://olhardigital.com.br/2026/12/09/seguranca/ia-acelera-ataques-ciberneticos-que-atingem-milhoes-na-australia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-cibernetico-1.jpg",
+    "resumo": "A rede Woolworths e a estatal Australia Post sofreram invasões digitais que expuseram dados de mais de dezenove milhões de pessoas em menos de uma semana. O uso de agentes autônomos de inteligência artificial reduziu o intervalo entre a identificação de brechas e a exploração maliciosa para apenas trinta e um minutos. Operadores de infraestrutura crítica perdem margem de resposta, enquanto o governo australiano amplia investigações de segurança nacional sobre incidentes globais."
    }
   ]
  }
