@@ -1941,6 +1941,13 @@
             "texto_original": "/etc, apenas texto puro).\n- Sem emojis, bullet points, asteriscos.\n- Sem as palavras proibidas: \"promessa\", \"revolucionário\".\n- Tom financeiro objetivo e analítico.",
             "motivo_falha": "O texto original continha apenas fragmentos de comandos e diretrizes com 23 palavras, estando severamente subdimensionado em relação ao piso de 60 palavras e sem o conteúdo factual da notícia.",
             "correcao_aplicada": "O Bitcoin avançou 3,8% nesta sessão, superando a marca de US$ 64.000 após captar US$ 420 milhões em ..."
+        },
+        {
+            "data": "2026-12-11T03:01:12.938489",
+            "tema": "Empresas & Negócios",
+            "texto_original": "A Petrobras (PETR3; PETR4) detalhou o cronograma de desembolso de R$ 15,3 bilhões em proventos aos seus acionistas, montante referente ao desempenho apurado no",
+            "motivo_falha": "O texto original estava incompleto e abaixo do limite mínimo de 60 palavras. Foi reescrito para cumprir a faixa de 60 a 90 palavras, estruturado nos três passos do padrão The Economist e finalizado com ponto final.",
+            "correcao_aplicada": "A Petrobras detalhou o cronograma para a distribuição de R$ 15,3 bilhões em proventos referentes ao ..."
         }
     ],
     "ultima_edicao_instagram": "2026-11-18"

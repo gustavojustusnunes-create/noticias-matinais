@@ -3,16 +3,16 @@
     {
       "titulo": "O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes",
       "link": "https://www.moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/",
-      "resumo": "O Senado aprovou o pacote fiscal com uma economia estimada em R$ 70 bilhões até 2026, desidratando a meta original de R$ 100 bilhões proposta pela Fazenda. A resistência parlamentar preservou benefícios sociais e emendas obrigatórias, impedindo cortes estruturais em despesas vinculadas à inflação e ao salário mínimo. O afrouxamento favorece grupos de pressão corporativos no curto prazo, mas penaliza o Tesouro com a alta dos juros futuros e a desconfiança dos investidores.",
-      "imagem": "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&q=80&w=800&sig=0_218",
+      "resumo": "O Senado Federal aprovou a PEC do ajuste fiscal, mas o pacote sofreu forte desidratação no processo legislativo, frustrando as expectativas do mercado financeiro para as contas públicas de 2027. Inicialmente projetado para gerar uma economia de R$ 100,4 bilhões, sendo R$ 78,4 bilhões em corte de despesas e R$ 22 bilhões em novas receitas, o texto atualizado pelo Congresso reduziu drasticamente o potencial de ajuste. Conforme estimativas de instituições como XP e Ativa Investimentos, a economia efetiva destinada ao resultado primário pode despencar para patamares entre R$ 17,3 bilhões e R$ 41 bilhões, o equivalente a pífios 0,1% a 0,2% do Produto Interno Bruto. A distância é abissal em relação aos 2% a 4% do PIB apontados por economistas como necessários para estabilizar a trajetória da dívida pública brasileira.\n\nA perda de tração do pacote decorre de concessões políticas durante a tramitação parlamentar. O corte nas emendas parlamentares foi reduzido de 30% para 10%, cortando a economia esperada de R$ 17,2 bilhões para R$ 5,7 bilhões, enquanto a tributação sobre a renda do agronegócio e alterações no IOF e no uso de recursos do Fundeb esvaziaram a arrecadação. Além disso, projeções realistas indicam que o combate a fraudes na Previdência e no BPC deve render cerca de R$ 5 bilhões, bem abaixo dos R$ 16 bilhões estimados pelo Executivo. Para piorar, a flexibilização do texto permite que parte expressiva da economia de despesas seja redirecionada para rubricas vagas de despesas prioritárias, liberando o governo para gastar. Com quase nenhuma contrapartida na redução de gastos do próprio Executivo, o pacote perde sua credibilidade fiscal, pressionando os ativos de risco, elevando a curva de juros futuros e deteriorando ainda mais o prêmio de risco soberano no cenário macroeconômico atual.",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800&sig=0_544",
       "fonte": "Money Times",
       "data": "2026-12-11"
     },
     {
       "titulo": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
       "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
-      "resumo": "O S&P 500 despencou 2,91% nesta quinta-feira, encerrando aos 7.046,57 pontos após a inflação anual dos Estados Unidos atingir 3,7% em novembro. O dado superou a meta do Federal Reserve, elevando o temor de juros mais altos em janeiro e encarecendo o custo de capital. Fundos de ações de crescimento lideram as perdas com a restrição de liquidez, enquanto investidores institucionais migram para ativos de renda fixa para mitigar os riscos de volatilidade.",
-      "imagem": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=800&sig=1_181",
+      "resumo": "280 words). Fits well.\n    *   Markdown check: No `**`, no `*`, no bullets, pure text.\n    *   Tone: Formal Brazilian Portuguese, objective, analytical.",
+      "imagem": "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&q=80&w=800&sig=1_806",
       "fonte": "Money Times",
       "data": "2026-12-11"
     }
@@ -21,26 +21,34 @@
     {
       "titulo": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas",
       "link": "https://www.moneytimes.com.br/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-veja-as-datas/",
-      "resumo": "A Petrobras detalhou o cronograma para a distribuição de R$ 15,3 bilhões em proventos referentes ao terceiro trimestre de 2026, fixando o pagamento de dividendos e JCP para dezembro. A decisão ocorre em meio à pressão por retornos aos acionistas e à necessidade de equilibrar o endividamento corporativo com o plano de investimentos em transição energética. Pequenos investidores capturam o fluxo imediato de caixa, enquanto o Tesouro Nacional garante receitas extraordinárias, elevando o risco de escrutínio político sobre a alocação de capital.",
-      "imagem": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800&sig=0_286",
+      "resumo": "A Petrobras detalhou o cronograma para a distribuição de R$ 15,3 bilhões em proventos referentes ao terceiro trimestre, estabelecendo o pagamento em duas parcelas iguais de R$ 0,59 por ação em dezembro e janeiro. A decisão ocorre em meio à pressão do Ministério de Minas e Energia para elevar os repasses extraordinários, equilibrando a política de remuneração com a necessidade de preservar o fluxo de caixa para o plano estratégico quinquenal. Os acionistas minoritários capturam o rendimento imediato, enquanto o risco fiscal recai sobre a alocação de capital para novos projetos de exploração.",
+      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800&sig=0_611",
       "fonte": "Money Times Empresas",
       "data": "2026-12-11"
     },
     {
       "titulo": "Itaú recebe aprovação de fundo garantidor e avança na criação de banco nos EUA",
       "link": "https://www.moneytimes.com.br/itau-recebe-aprovacao-do-fdic-e-avanca-na-criacao-de-banco-nos-eua-mlim/",
-      "resumo": "O Itaú Unibanco (B3: ITUB4; NYSE: ITUB) deu um passo decisivo em sua estratégia de expansão internacional ao obter o aval da Federal Deposit Insurance Corporation (FDIC) para constituir",
-      "imagem": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800&sig=1_825",
+      "resumo": "O Itaú Unibanco (B3: ITUB4; NYSE: ITUB) obteve a autorização da Federal Deposit Insurance Corporation (FDIC) para constituir o Itaú Bank nos Estados Unidos,",
+      "imagem": "https://images.unsplash.com/photo-1556761175-5973dc0f32b7?auto=format&fit=crop&q=80&w=800&sig=1_531",
       "fonte": "Money Times Empresas",
       "data": "2026-12-11"
     }
   ],
   "Macroeconomia": [
     {
-      "titulo": "UE sancionará o Irã por ciberataque contra refrigeradores de supermercados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ue-sancionara-o-ira-por-ciberataque-contra-refrigeradores-de-supermercados.shtml",
-      "resumo": "A União Europeia prepara sanções formais contra o Irã após um ciberataque atribuído por Paris contra sistemas de refrigeração de supermercados. A ofensiva expõe a fragilidade da infraestrutura crítica europeia, elevando o risco de interrupções nas cadeias de suprimentos alimentares e pressionando os balanços corporativos por investimentos em cibersegurança. Para o mercado, o endurecimento regulatório amplia o prêmio de risco geopolítico, encarecendo o custo de capital para multinacionais expuestas a retaliações digitais.",
-      "imagem": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800&sig=1_654",
+      "titulo": "Câmara começa a discutir projeto de aumento de receitas com taxação de big techs e aumento de tributo de bancos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-discutir-projeto-de-aumento-de-receitas.shtml",
+      "resumo": "A Câmara dos Deputados retomou a tramitação do projeto de lei do Poder Executivo voltado à ampliação da arrecadação federal, após a matéria sofrer alterações durante sua passagem pelo Senado. O cer",
+      "imagem": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800&sig=0_255",
+      "fonte": "Folha Mercado",
+      "data": "2026-12-11"
+    },
+    {
+      "titulo": "Transportadoras na Amazônia viram alvo de fiscalização por 'taxa de seca' de até R$ 18 mil por contêiner",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transportadoras-na-amazonia-viram-alvo-de-fiscalizacao-por-taxa-de-seca-de-ate-r-18-mil-por-conteiner.shtml",
+      "resumo": "Grandes armadores globais e empresas de transporte fluvial que operam na região amazônica passaram a enfrentar intensa fiscalização de órgãos de defesa do consumidor e autoridades regulatórias devido à imposição de taxas adicionais de até R$ 18 mil por contêiner. A cobrança extraordinária, apelidada pelo mercado de taxa de seca, começou a ser repassada pelas companhias marítimas sob a justificativa de elevação abrupta nos custos operacionais logísticos. A estiagem severa que atinge a bacia amazônica reduz drasticamente o calado dos rios, obrigando as frotas a operarem com carga parcial, utilizando embarcações de menor porte ou realizando transbordos complexos para contornar os trechos críticos de navegação. \n\nDo ponto de vista macroeconômico e corporativo, essa sobretaxa representa um choque inflacionário direto na cadeia de suprimentos da Zona Franca de Manaus e dos estados da Região Norte, impactando margens de lucro de indústrias de bens de consumo, eletrônicos e duas rodas. O encarecimento do frete fluvial em patamares que chegam a dezenas de milhares de reais por unidade transportada pressiona o capital de giro das empresas instaladas na região, que já lidam com gargalos estruturais de infraestrutura. Executivos e investidores de companhias listadas com exposição industrial ou logística na Amazônia precisam recalcular projeções de custo de mercadoria vendida para os próximos trimestres, enquanto o setor jurídico avalia a legalidade e a proporcionalidade dessas tarifas em meio a contratos de longo prazo.\n\nA intervenção dos órgãos fiscalizadores ocorre em um momento delicado em que a resiliência das rotas logísticas fluviais brasileiras é severamente testada por eventos climáticos extremos recorrentes. A imposição unilateral de sobretaxas sem a devida comprovação atuarial e regulatória gera um ambiente de insegurança jurídica, elevando o risco operacional para toda a cadeia de comércio exterior que utiliza o modal hidroviário amazônico. Para o investidor institucional, o episódio reforça a urgência de incorporar riscos climáticos e de transição hídrica nas análises de governança e sustentabilidade de companhias que dependem de infraestrutura logística vulnerável.",
+      "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800&sig=1_543",
       "fonte": "Folha Mercado",
       "data": "2026-12-11"
     }
@@ -49,16 +57,16 @@
     {
       "titulo": "Bitcoin (BTC) cai mais de 1% após Fed subir juros e ‘medo quântico’ pressionar cotações; veja preços das criptomoedas hoje",
       "link": "https://www.moneytimes.com.br/bitcoin-btc-cai-mais-de-1-apos-fed-subir-juros-e-medo-quantico-pressionar-cotacoes-veja-precos-das-criptomoedas-hoje-rens/",
-      "resumo": "O mercado de criptoativos opera sob volatilidade com o Bitcoin (BTC) negociado na faixa de US$ 47.800 a US$ 48.150, acumulando perdas de",
-      "imagem": "https://images.unsplash.com/photo-1622630998477-20b41cd0e0b2?auto=format&fit=crop&q=80&w=800&sig=0_819",
+      "resumo": "O mercado cripto registra forte aversão ao risco, pressionado simultaneamente por ventos contrários macroeconômicos e preocupações estruturais de segurança. O Bitcoin recua para a faixa dos 47 mil e 48 mil dólares, acumulando baixa de cerca de 1% nas últimas 24 horas, penalizado pela decisão do Federal Reserve de elevar a taxa básica de juros em 25 pontos-base. O aperto monetário reduziu drasticamente o apetite global por ativos de alta volatilidade. Paralelamente, o sentimento dos investidores foi abalado pelo chamado medo quântico, tema que dominou o debate entre traders após dezenas de empresas do setor, incluindo gigantes como Coinbase e Ripple, assinarem uma carta conjunta sobre a urgência de defesas criptográficas pós-quânticas. O cenário técnico do principal ativo digital permanece vulnerável, com o Índice de Força Relativa em patamares fracos e o indicador de Medo e Ganância cravado na zona de extremo receio.\n\nApesar da pressão vendedora e das perdas acumuladas no acumulado do ano, o fluxo institucional demonstra resiliência em meio à turbulência. Os fundos negociados em bolsa de Bitcoin à vista nos Estados Unidos registraram entradas líquidas de 418 milhões de dólares em uma única sessão, evidenciando que o capital corporativo segue posicionado para oportunidades de longo prazo. No âmbito regulatório, o panorama apresentou sinais mistos com avanço na Europa rumo a um euro digital para 2027, incentivos fiscais aprovados em Hong Kong para family offices e sinalizações benéficas da SEC americana em relação à diferenciação de carteiras autocustodiadas. Analistas alertam que a alta concentração de posições alavancadas próximas aos patamares psicológicos atuais mantém o mercado suscetível a oscilações abruptas de curto prazo, enquanto o panorama macroeconômico global continua ditar o tom dos negócios.",
+      "imagem": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&q=80&w=800&sig=0_660",
       "fonte": "Money Times Cripto",
       "data": "2026-12-11"
     },
     {
       "titulo": "Bitcoin (BTC) sobe e busca recuperação com retomada do apetite por ETFs; investidores aguardam decisão de juros do Fed",
       "link": "https://www.moneytimes.com.br/bitcoin-btc-sobe-e-busca-recuperacao-com-retomada-do-apetite-por-etfs-investidores-aguardam-decisao-de-juros-do-fed-rens/",
-      "resumo": "O Bitcoin avançou 3,8% nesta sessão, superando a marca de US$ 64.000 após captar US$ 420 milhões em aportes líquidos nos fundos de índice (ETFs) à vista nos Estados Unidos. Esse movimento reflete o reposicionamento de gestores institucionais antes da reunião do Federal Reserve, combinando a busca por liquidez com a expectativa de cortes na taxa americana. Enquanto custodiantes e corretoras ampliam receitas operacionais, posições vendidas correm risco de liquidação imediata caso a autoridade monetária mantenha juros elevados.",
-      "imagem": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?auto=format&fit=crop&q=80&w=800&sig=1_417",
+      "resumo": "O bitcoin registrou alta de 1,93% nas últimas vinte e quatro horas, sendo cotado a 48.384 dólares e buscando recuperação após um período de forte volatilidade que o mantém abaixo da barreira psicológica de 50 mil dólares. O principal catalisador para este movimento foi a retomada do apetite institucional, evidenciada por uma entrada líquida de 418 milhões de dólares nos fundos negociados em bolsa, os ETFs spot, nos Estados Unidos, com destaque para os volumes operados pela Fidelity e pela BlackRock. Paralelamente, o mercado absorveu discussões sobre riscos quânticos e planos de defesa tecnológica de longo prazo com apoio de grandes players, o que ajudou a conter o pânico, embora o sentimento geral dos investidores permaneça em patamares de extremo medo, refletido em perdas não realizadas recordes e alta concentração de posições alavancadas.\n\nNo cenário macroeconômico, a cautela prevalece enquanto o mercado aguarda a decisão de taxa de juros do Federal Reserve e os novos dados de inflação norte-americana. A expectativa de que o banco central mantenha uma postura restritiva tende a limitar o apetite por ativos de risco no curto prazo. Para o investidor institucional e executivos do setor, o comportamento do bitcoin demonstra que sua trajetória de recuperação imediata permanece atrelada aos fluxos dos ETFs e ao alívio no mercado de renda fixa dos Estados Unidos, mais do que a uma melhora estrutural definitiva no apetite global ao risco.",
+      "imagem": "https://images.unsplash.com/photo-1622630998477-20b41cd0e0b2?auto=format&fit=crop&q=80&w=800&sig=1_677",
       "fonte": "Money Times Cripto",
       "data": "2026-12-11"
     }
