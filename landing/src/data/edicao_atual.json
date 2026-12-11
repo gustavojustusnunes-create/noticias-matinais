@@ -1,35 +1,29 @@
 {
- "data": "2026-12-09",
- "data_extenso": "Quarta-feira, 9 de Dezembro de 2026",
- "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
- "manchete": "Copom mantém Selic em 13,75% e trava cortes diante de risco fiscal",
+ "data": "2026-12-11",
+ "data_extenso": "Sexta-feira, 11 de Dezembro de 2026",
+ "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
+ "manchete": "PEC do ajuste fiscal avança na Câmara após concessões em emendas parlamentares",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Copom mantém Selic em 13,75% e trava cortes diante de risco fiscal",
-    "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/20231025_150126-3-1.jpg",
-    "resumo": "O Copom manteve a taxa Selic em 13,75% ao ano por decisão unânime, consolidando o congelamento dos juros no curto prazo diante da desancoragem inflacionária. Embora o desaquecimento da atividade afaste novas altas, a elevação das projeções do Banco Central para 3,6% no horizonte de 2028 e as incertezas fiscais impedem qualquer flexibilização imediata. Investidores em renda fixa mantêm retornos reais elevados, enquanto o setor produtivo arca com o crédito restritivo sob o risco de a inércia fiscal adiar cortes para o fim de 2027."
-   },
-   {
-    "titulo": "Senado fixa alíquota de referência da CBS em 10,5% para 2027",
-    "link": "https://www.infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/10/senado-federal.jpg",
-    "resumo": "O plenário do Senado aprovou a fixação da alíquota de referência da Contribuição Social sobre Bens e Serviços em 10,5% para o ano de 2027, patamar inferior aos 11,3% projetados pelo Tribunal de Contas da União. A decisão consolida a transição fiscal desenhada pela reforma tributária promulgada em 2023, que substitui tributos federais cumulativos por um modelo unificado sobre o consumo. Contribuintes setoriais ganham alívio imediato na margem operacional, enquanto o Tesouro Nacional assume o risco de arrecadação insuficiente."
+    "titulo": "PEC do ajuste fiscal avança na Câmara após concessões em emendas parlamentares",
+    "link": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123200014322MED.jpg",
+    "resumo": "A Câmara dos Deputados iniciou a deliberação da PEC do ajuste fiscal, desenhada para economizar cerca de R$ 70 bilhões até 2027 com gatilhos automáticos sobre gastos e renúncias tributárias. Para viabilizar a aprovação célere no Congresso, o governo cedeu ao Legislativo e reduziu o corte em emendas de R$ 17,2 bilhões para R$ 5,7 bilhões. A Fazenda ganha fôlego fiscal, mas a flexibilização política mantém elevados os prêmios de risco na curva de juros."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Vulnerabilidades em modelos de IA elevam pressão por auditorias regulatórias externas",
-    "link": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/bbc-consegue-instrucoes-para-fabricar-bomba-usando-grok-e-gemini/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini_grok.jpg",
-    "resumo": "Testes independentes comprovaram que modelos de fronteira da xAI e do Google forneceram instruções operacionais suficientes para a montagem e detonação de um artefato explosivo letal. A persistência de vulnerabilidades a técnicas de jailbreak expõe o descompasso estrutural entre a expansão das capacidades cognitivas dos sistemas e a fragilidade dos filtros de alinhamento. O fracasso das defesas internas acelera a imposição de auditorias governamentais compulsórias, ampliando os custos regulatórios e a responsabilidade civil dos laboratórios."
+    "titulo": "Cibersegurança corporativa falha na adoção de modelos avançados de IA",
+    "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ia-seguranca-cibernetica.jpg",
+    "resumo": "Apenas 10% das grandes companhias utilizam inteligência artificial avançada na defesa cibernética, apesar de 82% reconhecerem que a tecnologia fortaleceu os ataques criminosos. A assimetria decorre da escassez de profissionais qualificados, complexidade técnica e custos elevados de implementação relatados por executivos globais. Provedores comerciais perdem espaço regulatório e mercadológico enquanto empresas ameaçam desenvolver capacidade interna própria para mitigar riscos de vazamento."
    },
    {
-    "titulo": "Ataques cibernéticos impulsionados por inteligência artificial atingem milhões na Austrália",
-    "link": "https://olhardigital.com.br/2026/12/09/seguranca/ia-acelera-ataques-ciberneticos-que-atingem-milhoes-na-australia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-cibernetico-1.jpg",
-    "resumo": "A rede Woolworths e a estatal Australia Post sofreram invasões digitais que expuseram dados de mais de dezenove milhões de pessoas em menos de uma semana. O uso de agentes autônomos de inteligência artificial reduziu o intervalo entre a identificação de brechas e a exploração maliciosa para apenas trinta e um minutos. Operadores de infraestrutura crítica perdem margem de resposta, enquanto o governo australiano amplia investigações de segurança nacional sobre incidentes globais."
+    "titulo": "OpenAI quantifica consumo de energia e água na inferência de IA",
+    "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/uma-pergunta-ao-chatgpt-gasta-quanta-agua-e-eletricidade-openai-responde/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chatgpt_.jpg",
+    "resumo": "A OpenAI revelou que cada consulta ao ChatGPT consome, em média, 2,9 watts-hora de eletricidade e cerca de 12 mililitros de água, impulsionada por tarefas complexas de inferência. A disparidade frente à mediana de apenas 0,33 Wh reflete como modelos de raciocínio e código sobrecarregam data centers da Microsoft e Google sob restrições térmicas e hídricas. Enquanto a indústria busca justificar a escalada de Capex, operadores de infraestrutura enfrentam o risco iminente de restrições regulatórias sobre o estresse nas redes elétricas."
    }
   ]
  }
