@@ -2,28 +2,34 @@
  "data": "2026-12-11",
  "data_extenso": "Sexta-feira, 11 de Dezembro de 2026",
  "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
- "manchete": "PEC do ajuste fiscal avança na Câmara após concessões em emendas parlamentares",
+ "manchete": "Câmara aprova em primeiro turno PEC do ajuste fiscal do governo",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "PEC do ajuste fiscal avança na Câmara após concessões em emendas parlamentares",
+    "titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal do governo",
+    "link": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123195850224MED.jpg",
+    "resumo": "A Câmara dos Deputados aprovou em primeiro turno, com teto de crescimento real de 1,8% ao ano, a PEC do ajuste fiscal que visa conter a dívida pública. O avanço legislativo foi viabilizado pelo apensamento da Reforma da Previdência e por concessões políticas que reduziram o corte de emendas parlamentares de 30% para 10%. Com a desidratação do texto negociada com a oposição, a economia anual projetada recuou de R$ 78,4 bilhões para R$ 70 bilhões, transferindo o risco fiscal para as contas de 2027."
+   },
+   {
+    "titulo": "Câmara avança em PEC fiscal com economia projetada de R$ 70 bilhões",
     "link": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
     "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123200014322MED.jpg",
-    "resumo": "A Câmara dos Deputados iniciou a deliberação da PEC do ajuste fiscal, desenhada para economizar cerca de R$ 70 bilhões até 2027 com gatilhos automáticos sobre gastos e renúncias tributárias. Para viabilizar a aprovação célere no Congresso, o governo cedeu ao Legislativo e reduziu o corte em emendas de R$ 17,2 bilhões para R$ 5,7 bilhões. A Fazenda ganha fôlego fiscal, mas a flexibilização política mantém elevados os prêmios de risco na curva de juros."
+    "resumo": "A Câmara dos Deputados iniciou a análise da PEC fiscal aprovada pelo Senado, projetando uma economia de R$ 70 bilhões para 2027. O avanço legislativo ocorre mediante a flexibilização de cortes em emendas parlamentares, reduzidas de 30% para 10%. A medida consolida o pacote de ajuste fiscal para conter a expansão da dívida pública, transferindo o ônus do controle de despesas para estados, municípios e beneficiários de programas sociais, sob risco de enfraquecimento das metas primárias caso ocorram resistências políticas."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Cibersegurança corporativa falha na adoção de modelos avançados de IA",
+    "titulo": "A Lacuna Crítica entre Ameaças e Defesas por Inteligência Artificial",
     "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
     "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ia-seguranca-cibernetica.jpg",
-    "resumo": "Apenas 10% das grandes companhias utilizam inteligência artificial avançada na defesa cibernética, apesar de 82% reconhecerem que a tecnologia fortaleceu os ataques criminosos. A assimetria decorre da escassez de profissionais qualificados, complexidade técnica e custos elevados de implementação relatados por executivos globais. Provedores comerciais perdem espaço regulatório e mercadológico enquanto empresas ameaçam desenvolver capacidade interna própria para mitigar riscos de vazamento."
+    "resumo": "Apenas 10% das companhias globais com faturamento superior a US$ 1 bilhão utilizam inteligência artificial avançada na cibersegurança, apesar de 97% terem sofrido incidentes associados à tecnologia no último ano. A baixa adoção decorre da escassez de profissionais qualificados, custos de implementação e receios quanto ao vazamento de dados confidenciais. Fornecedores de modelos de fronteira perdem espaço corporativo para iniciativas internas de desenvolvimento, elevando o risco sistêmico de brechas operacionais em larga escala."
    },
    {
-    "titulo": "OpenAI quantifica consumo de energia e água na inferência de IA",
+    "titulo": "Estudo da OpenAI revela custo energético de consultas ao ChatGPT",
     "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/uma-pergunta-ao-chatgpt-gasta-quanta-agua-e-eletricidade-openai-responde/",
     "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chatgpt_.jpg",
-    "resumo": "A OpenAI revelou que cada consulta ao ChatGPT consome, em média, 2,9 watts-hora de eletricidade e cerca de 12 mililitros de água, impulsionada por tarefas complexas de inferência. A disparidade frente à mediana de apenas 0,33 Wh reflete como modelos de raciocínio e código sobrecarregam data centers da Microsoft e Google sob restrições térmicas e hídricas. Enquanto a indústria busca justificar a escalada de Capex, operadores de infraestrutura enfrentam o risco iminente de restrições regulatórias sobre o estresse nas redes elétricas."
+    "resumo": "A OpenAI divulgou que cada consulta ao ChatGPT consumiu, em média, 2,9 watts-hora de eletricidade e 0,97 mililitro de água diretamente nos data centers em julho de 2026. O levantamento mede o impacto ambiental do processamento computacional intensivo, incluindo refrigeração de servidores e geração de energia nas redes elétricas. Tarefas complexas elevam exponencialmente as médias em relação às medianas, ameaçando as metas corporativas de sustentabilidade diante da expansão global da inteligência artificial."
    }
   ]
  }
