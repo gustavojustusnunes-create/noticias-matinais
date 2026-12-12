@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-12",
+  "data_extenso": "Sábado, 12 de Dezembro de 2026",
+  "manchete": "Diretora do Fed projeta novas altas de juros contra inflação persistente",
+  "arquivo_html": "2026-12-12.html"
+ },
+ {
   "data": "2026-12-11",
   "data_extenso": "Sexta-feira, 11 de Dezembro de 2026",
   "manchete": "Câmara aprova em primeiro turno PEC do ajuste fiscal do governo",
@@ -352,11 +358,5 @@
   "data_extenso": "Segunda-feira, 12 de Outubro de 2026",
   "manchete": "Bolsas Europeias em Alta: Balanços e Geopolítica Moldam Expectativas",
   "arquivo_html": "2026-10-12.html"
- },
- {
-  "data": "2026-10-11",
-  "data_extenso": "Domingo, 11 de Outubro de 2026",
-  "manchete": "Arábia Saudita sente impacto da guerra após ataque com 12 mortos em aeroporto",
-  "arquivo_html": "2026-10-11.html"
  }
 ]
