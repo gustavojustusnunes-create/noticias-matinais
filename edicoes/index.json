@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-13",
+  "data_extenso": "Domingo, 13 de Dezembro de 2026",
+  "manchete": "Ataques houthis à infraestrutura saudita elevam prêmio de risco no petróleo",
+  "arquivo_html": "2026-12-13.html"
+ },
+ {
   "data": "2026-12-12",
   "data_extenso": "Sábado, 12 de Dezembro de 2026",
   "manchete": "Diretora do Fed projeta novas altas de juros contra inflação persistente",
@@ -352,11 +358,5 @@
   "data_extenso": "Terça-feira, 13 de Outubro de 2026",
   "manchete": "B3 Aprofunda Acesso a Juros EUA com Novos Futuros em Reais",
   "arquivo_html": "2026-10-13.html"
- },
- {
-  "data": "2026-10-12",
-  "data_extenso": "Segunda-feira, 12 de Outubro de 2026",
-  "manchete": "Bolsas Europeias em Alta: Balanços e Geopolítica Moldam Expectativas",
-  "arquivo_html": "2026-10-12.html"
  }
 ]
