@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-15",
+  "data_extenso": "Terça-feira, 15 de Dezembro de 2026",
+  "manchete": "Congresso eleva receita do Orçamento em R$ 15,1 bilhões",
+  "arquivo_html": "2026-12-15.html"
+ },
+ {
   "data": "2026-12-13",
   "data_extenso": "Domingo, 13 de Dezembro de 2026",
   "manchete": "Banco Central calibra comunicação sobre Selic em 13,75% sob risco inflacionário",
@@ -352,11 +358,5 @@
   "data_extenso": "Quarta-feira, 14 de Outubro de 2026",
   "manchete": "Capital Estrangeiro Inunda B3 Pós-Eleições: Liquidez e Risco",
   "arquivo_html": "2026-10-14.html"
- },
- {
-  "data": "2026-10-13",
-  "data_extenso": "Terça-feira, 13 de Outubro de 2026",
-  "manchete": "B3 Aprofunda Acesso a Juros EUA com Novos Futuros em Reais",
-  "arquivo_html": "2026-10-13.html"
  }
 ]

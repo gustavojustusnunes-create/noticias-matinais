@@ -1,35 +1,35 @@
 {
- "data": "2026-12-13",
- "data_extenso": "Domingo, 13 de Dezembro de 2026",
- "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
- "manchete": "Banco Central calibra comunicação sobre Selic em 13,75% sob risco inflacionário",
+ "data": "2026-12-15",
+ "data_extenso": "Terça-feira, 15 de Dezembro de 2026",
+ "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
+ "manchete": "Congresso eleva receita do Orçamento em R$ 15,1 bilhões",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Banco Central calibra comunicação sobre Selic em 13,75% sob risco inflacionário",
-    "link": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/10/Feriados-em-novembro-e1730411361785.jpg",
-    "resumo": "O Banco Central do Brasil divulga a ata do Copom e o Relatório de Política Monetária após manter a taxa Selic em 13,75% pela segunda reunião consecutiva. A autoridade monetária busca calibrar o aperto diante da desaceleração da atividade econômica, enquanto avalia os impactos da reoneração de combustíveis e das cotações de petróleo sobre a inflação futura. O mercado de crédito corporativo absorve o custo de juros prolongados, enquanto investidores monitoram a rigidez das expectativas fiscais."
+    "titulo": "Congresso eleva receita do Orçamento em R$ 15,1 bilhões",
+    "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/img20261211110124930MED.jpg",
+    "resumo": "A Comissão Mista de Orçamento aprovou a revisão do relatório de receitas de 2027, incorporando R$ 15,1 bilhões adicionais provenientes de novas taxações. O reforço fiscal decorre da imposição de uma alíquota de 5% sobre plataformas digitais, da elevação da CSLL dos bancos para 25% e da taxação de aplicações financeiras antes isentas. O superávit primário projetado deve saltar para mais de R$ 30 bilhões, beneficiando o caixa do governo enquanto penaliza o setor financeiro e o mercado de capitais."
    },
    {
-    "titulo": "China amplia habilitação de frigoríficos e aprofunda dependência comercial do agronegócio brasileiro",
-    "link": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/09/Carne-bovina.jpg?fit=1920%2C1354&quality=70&strip=all",
-    "resumo": "A alfândega chinesa habilitou mais sete frigoríficos brasileiros para exportação de carnes bovina, de aves e suína, elevando para onze o total de plantas aprovadas após auditorias recentes. A medida consolida a China como esteio das contas externas do agronegócio brasileiro, parceiro que absorveu 51,4 bilhões de dólares até novembro, dos quais 7,9 bilhões em proteína animal. Beneficiam-se os exportadores de proteína com maior geração de divisas, mas a concentração eleva o risco cambial e comercial frente a eventuais barreiras sanitárias bilaterais."
+    "titulo": "Fuga estrangeira e queda do minério pressionam Ibovespa para mínimas do ano",
+    "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
+    "resumo": "O Ibovespa recuou 0,98%, aos 163.550 pontos, renovando a pontuação mínima desde janeiro sob forte desvalorização de 4,33% da Vale. O movimento reflete o recuo de mais de 3% no minério de ferro em Dalian e a fuga de R$ 10,4 bilhões em capital estrangeiro em dezembro, amplificada pelo compasso de espera institucional com as contas públicas. Exportadoras de commodities e o setor financeiro perdem tração, enquanto a sangria de recursos externos eleva o risco imediato de revisão dos prêmios de risco local."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Casa Branca impõe inteligência artificial na ciberdefesa de infraestruturas críticas",
-    "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/trump-ordena-uso-de-ia-para-combater-ataques-hackers-contra-a-casa-branca/",
-    "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/10/donald-trump-3-e1793631366663.jpg",
-    "resumo": "A Casa Branca determinou que agências federais adotem modelos de inteligência artificial para varredura e remediação automatizada de vulnerabilidades em sistemas de infraestrutura crítica. A ordem executiva responde à escalada de ciberataques impulsionados por ferramentas automatizadas, evidenciada por invasões recentes que paralisaram serviços estaduais americanos e expuseram dados de mais de 575 mil passageiros na Europa. A estratégia favorece fornecedores de segurança cibernética de fronteira, mas expõe operadores de redes legadas ao risco imediato de obsolescência criptográfica."
+    "titulo": "OpenAI Lança Ferramenta Skydive para Controle Autônomo de Desktops",
+    "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/openai-lanca-skydive-ferramenta-que-controla-o-computador-por-comandos-de-voz-e-texto/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-macos-dock-hover.jpg",
+    "resumo": "A OpenAI lançou nesta segunda-feira (14) o Skydive, interface de desktop que executa tarefas em computadores por comandos de voz e texto até 26 vezes mais rápido que versões anteriores. A arquitetura substitui capturas de tela estáticas por transmissão contínua de vídeo e áudio em tempo real, reduzindo o tempo de conclusão de tarefas no benchmark OSWorld 2.1 de onze para dois minutos. A tecnologia consolida a corrida por automação de fluxos de trabalho, ameaçando players tradicionais de software corporativo e elevando a pressão sobre os padrões globais de segurança operacional."
    },
    {
-    "titulo": "Microsoft alerta para ataque com IA contra infraestrutura crítica dos EUA",
-    "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/microsoft-alerta-havera-grande-ataque-de-ia-em-60-dias/",
-    "imagem": "https://img.odcdn.com.br/wp-content/uploads/2026/11/shutterstock_2751243957.jpg",
-    "resumo": "O presidente da Microsoft, Brad Smith, alertou que a infraestrutura crítica dos Estados Unidos enfrentará um ataque cibernético massivo viabilizado por inteligência artificial dentro de 60 dias. A assimetria decorre da velocidade com que agentes maliciosos usam IA para explorar falhas de software, superando o ritmo de resposta técnica e expondo redes federais. Operadores de infraestrutura essencial enfrentam risco iminente de paralisia, forçando Washington e gigantes de nuvem a adotar contraofensivas autônomas."
+    "titulo": "Meta Planejou Gastar Milhões em Livros para Treinar IA",
+    "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/meta-queria-gastar-r-462-milhoes-em-livros-para-treinar-sua-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/meta-2.jpg",
+    "resumo": "A Meta desenvolveu o Projeto Vellum para adquirir e digitalizar milhões de livros físicos, destinando até 80 milhões de dólares para expandir o treinamento de seus modelos de inteligência artificial. A iniciativa ocorreu após entendimentos jurídicos distinguirem a legalidade do uso de obras adquiridas formalmente em relação a cópias piratas. Editoras e autores enfrentam perdas de controle patrimonial, enquanto a empresa consolida vantagens em infraestrutura de dados diante de restrições regulatórias."
    }
   ]
  }
