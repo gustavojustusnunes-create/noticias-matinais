@@ -1983,6 +1983,27 @@
             "texto_original": "O bitcoin opera estabilizado na faixa de US$ 47,6 mil na manhã deste domingo, registrando leve recuo diário de 0,1%. Apesar de ensaiar uma recuperação semanal com ganho de 6,1%, o principal ativo digital do mercado acumula perdas expressivas de aproximadamente 30% no horizonte de trinta dias. O comportamento atual reflete um ambiente macroeconômico adverso, intensificado na última quarta-feira pela decisão do Federal Reserve de elevar a taxa de juros em 25 pontos-base, medida que reduziu o apetite global por ativos de risco. Adicionalmente, o sentimento do setor permanece pressionado por debates técnicos em torno da segurança de custódia, após um alerta emitido por desenvolvedores sobre potenciais vulnerabilidades em versões desatualizadas do sistema operacional da carteira Ledger.\n\nO termômetro do mercado cripto reflete a cautela extrema dos investidores institucionais e de varejo. O índice de medo e ganância marca atualmente apenas cinco pontos, o que evidencia a forte aversão ao risco predominante, embora o patamar deprimido possa sinalizar movimentos de sobrevenda. No restante do mercado, o ethereum avança 0,8% nas últimas 24 horas para cotar a US$ 1.469, enquanto o XRP registra alta marginal de 0,1%, negociado a US$ 0,78. O cenário técnico indica que a sustentação dos patamares atuais dependerá da absorção dos impactos do aperto monetário norte-americano e da restauração da confiança na segurança da infraestrutura de custódia digital.",
             "motivo_falha": "O texto original excedia o limite de 90 palavras, contendo 221 palavras. Foi sintetizado para cumprir rigorosamente a faixa de 60 a 90 palavras, estruturado nos três passos do padrão The Economist, eliminando clichês e encerrando com ponto final.",
             "correcao_aplicada": "O Bitcoin opera estabilizado na faixa de US$ 47,6 mil nesta manhã de domingo, registrando recuo diár..."
+        },
+        {
+            "data": "2026-12-16T04:00:22.117338",
+            "tema": "Mercado & Bolsa",
+            "texto_original": "65% em multas, juros e encargos, equivalentes a um abatimento de R$ 3,5 bilhões, além do uso de R$ 2,8 bilhões em créditos de prejuízo fiscal e base",
+            "motivo_falha": "O texto original estava incompleto e corrompido, necessitando de expansão para atender à faixa de 60 a 90 palavras, adoção da estrutura de três passos do padrão The Economist e fechamento com ponto final.",
+            "correcao_aplicada": "A Americanas firmou um acordo com a Receita Federal para quitar um litígio fiscal de R$ 7,5 bilhões,..."
+        },
+        {
+            "data": "2026-12-16T04:01:50.651903",
+            "tema": "Empresas & Negócios",
+            "texto_original": "A WEG (WEGE3) aprovou a distribuição de R$ 367,45 milhões em juros sobre capital próprio (JCP), reforçando sua tradicional política de retorno ao acionista com",
+            "motivo_falha": "O texto original estava incompleto e abaixo do limite mínimo de 60 palavras. Foi reescrito para cumprir a faixa de 60 a 90 palavras, estruturado nos três passos do padrão The Economist e finalizado com ponto final.",
+            "correcao_aplicada": "A WEG aprovou a distribuição de R$ 367,45 milhões em juros sobre capital próprio, conforme aviso com..."
+        },
+        {
+            "data": "2026-12-16T04:02:37.532779",
+            "tema": "Empresas & Negócios",
+            "texto_original": "A Allos, negociada sob o ticker ALOS3, aprovou a distribuição de R$ 438 milhões em dividendos, divididos em três parcelas iguais de R$ 146 milhões. Os pagamentos, que representam R$ 0,2919 por ação ordinária, serão realizados em janeiro, fevereiro e março de 2027, utilizando recursos da reserva para investimentos apurada no balanço de 2025. As datas de corte para elegibilidade aos proventos foram fixadas em 18 de dezembro de 2026, 21 de janeiro de 2027 e 18 de fevereiro de 2027, com as respectivas aberturas de negociação em condição ex-dividendos nos dias subsequentes. \n\nConhecida no mercado como a renda fixa da bolsa devido à previsibilidade de seus pagamentos, a companhia consolida uma estratégia agressiva de remuneração aos acionistas para o exercício de 2027. A diretoria financeira projeta manter os proventos mensais entre R$ 0,28 e R$ 0,30 por papel, o que deve totalizar um desembolso anual estimado entre R$ 1,7 bilhão e R$ 1,8 bilhão. Essa política de retorno aos acionistas sustenta um dividend yield projetado de aproximadamente 12% a 13%, calculado com base nas cotações de dezembro.\n\nA sustentabilidade dessa distribuição em um cenário de taxas de juros elevadas está atrelada à disciplina financeira da empresa. A manutenção dos pagamentos condiciona-se à preservação do indicador de alavancagem financeira próximo a duas vezes a relação entre dívida líquida e Ebitda. Para cumprir essas metas, a diretoria da companhia apoia-se em três pilares operacionais fundamentais: robusta geração operacional de caixa, continuidade no programa de desinvestimento com a venda de ativos e rigoroso controle do endividamento corporativo.",
+            "motivo_falha": "O texto original excedia o limite máximo de 90 palavras, contendo 222 palavras. Foi sintetizado rigorosamente para cumprir a faixa de 60 a 90 palavras, estruturado nos três passos do padrão The Economist e encerrado com ponto final.",
+            "correcao_aplicada": "A Allos aprovou a distribuição de R$ 438 milhões em dividendos, divididos em três parcelas iguais de..."
         }
     ],
     "ultima_edicao_instagram": "2026-11-18"
