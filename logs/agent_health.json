@@ -1,6 +1,6 @@
 {
-    "timestamp_scan": "2026-12-15T03:55:31.469295-03:00",
-    "data_hoje": "2026-12-15",
+    "timestamp_scan": "2026-12-16T01:29:16.901001-03:00",
+    "data_hoje": "2026-12-16",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
     "auto_recuperacoes": [],
@@ -8,16 +8,16 @@
         "journal": {
             "nome": "All News Journal (Edição Diária)",
             "status": "ONLINE",
-            "detalhe": "Edição publicada com sucesso (4 notícias).",
-            "ultima_edicao": "2026-12-15",
+            "detalhe": "Edição publicada com sucesso (3 notícias).",
+            "ultima_edicao": "2026-12-16",
             "horario_previsto": "05:20 BRT",
-            "total_itens": 4
+            "total_itens": 3
         },
         "finance": {
             "nome": "All News Finance",
             "status": "ONLINE",
             "detalhe": "Edição de mercado publicada (0 análises).",
-            "ultima_edicao": "2026-12-15",
+            "ultima_edicao": "2026-12-16",
             "horario_previsto": "05:25 BRT",
             "total_itens": 0
         },
@@ -31,15 +31,15 @@
         "supervisor": {
             "nome": "AI Quality Supervisor",
             "status": "ONLINE",
-            "detalhe": "Auditoria cognitiva ativa. 276 lições de aprendizado acumuladas.",
-            "licoes_aprendidas": 276,
+            "detalhe": "Auditoria cognitiva ativa. 279 lições de aprendizado acumuladas.",
+            "licoes_aprendidas": 279,
             "fotos_rastreadas": 50
         },
         "watchdog": {
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-12-15 03:55 BRT",
+            "ultimo_scan": "2026-12-16 01:29 BRT",
             "incidentes_abertos": 0
         }
     }
