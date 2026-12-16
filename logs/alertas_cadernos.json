@@ -145,5 +145,19 @@
       "Ceia de Natal 2026: veja o que ficou mais caro e o que está mais em conta"
     ],
     "timestamp": "2026-12-06T14:19:08.765184-03:00"
+  },
+  {
+    "data": "2026-12-16",
+    "caderno": "Macroeconomia & Mercados",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 8 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 6.5/10.",
+    "exemplos_descartados": [
+      "XP lança documentário sobre seus 25 anos e a transformação do mercado financeiro",
+      "Google pagará US$ 1 bilhão e permitirá que pais e escolas desliguem IA nas buscas",
+      "Mpox: SP confirma segunda morte pela doença",
+      "FII RBVA11 transforma imóvel bancário em ativo multiuso na Liberdade em SP",
+      "Fachin recebe alta após passar noite internado em hospital de Brasília"
+    ],
+    "timestamp": "2026-12-16T16:22:25.334864-03:00"
   }
 ]

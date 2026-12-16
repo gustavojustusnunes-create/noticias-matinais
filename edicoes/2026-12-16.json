@@ -2,28 +2,20 @@
  "data": "2026-12-16",
  "data_extenso": "Quarta-feira, 16 de Dezembro de 2026",
  "editorial": "Sua dose diária de informação essencial, direto ao ponto.",
- "manchete": "Brasil rejeita Declaração do Doral e se isola na cúpula do G20",
+ "manchete": "Nvidia lança modelo de IA focado em decisão automatizada",
  "cadernos": {
-  "Macroeconomia & Mercados": [
-   {
-    "titulo": "Brasil rejeita Declaração do Doral e se isola na cúpula do G20",
-    "link": "https://www.infomoney.com.br/mundo/g20-brasil-foi-unico-dos-37-participantes-que-nao-assinou-declaracao-do-doral/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-14T172205Z_1588759743_RC2T7PAYX9W4_RTRMADP_3_G20-SUMMIT.jpg",
-    "resumo": "O Brasil recusou-se a assinar a Declaração do Doral, tornando-se a única delegação entre os 37 participantes da cúpula do G20 a rejeitar o documento final. O impasse decorreu da exclusão de salvaguardas sobre transição energética e compromissos climáticos fixados sob a presidência brasileira de 2024, diante da pauta restritiva promovida por Washington. O isolamento diplomático amplia o atrito bilateral com os Estados Unidos e eleva a incerteza sobre a atração de capitais externos vinculados à agenda verde."
-   }
-  ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Pentágono solicita cinquenta bilhões de dólares para infraestrutura de inteligência artificial",
-    "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg",
-    "resumo": "O governo dos Estados Unidos solicitou ao Congresso cinquenta bilhões de dólares adicionais para expandir a capacidade de processamento de inteligência artificial do Pentágono. Os recursos visam contratar plataformas comerciais e construir centros de dados protegidos para operações militares sigilosas. A execução do plano enfrenta obstáculos orçamentários no Legislativo e barreiras técnicas na construção de instalações seguras, beneficiando grandes fornecedores de tecnologia e elevando o risco de atrasos na modernização das Forças Armadas."
+    "titulo": "Nvidia lança modelo de IA focado em decisão automatizada",
+    "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-5.jpg",
+    "resumo": "A Nvidia lançou o Nemotron 3.5 Decision, um modelo de inteligência artificial com 8,49 bilhões de parâmetros e pesos abertos na Hugging Face. O sistema prioriza a escolha entre alternativas estruturadas em vez de gerar texto, reduzindo custos operacionais ao evitar LLMs em tarefas repetitivas. A tecnologia pressiona rivais de automação e exige que empresas integrem camadas de segurança baseadas em hardware de menor latência."
    },
    {
-    "titulo": "União Europeia criminaliza desenvolvimento de IA voltada a abuso sexual infantil",
-    "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/ue-preve-prisao-para-quem-criar-imagens-de-abuso-infantil-com-ia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/abuso-infantil.jpg",
-    "resumo": "O Parlamento Europeu aprovou por 637 votos a dois a criminalização do desenvolvimento, adaptação ou posse de ferramentas de inteligência artificial voltadas à geração de abuso sexual infantil, com penas de até dois anos de prisão. A medida fecha lacunas do enquadramento penal diante da proliferação de modelos generativos de código aberto e estende os prazos de prescrição para até 32 anos. Enquanto autoridades ganham respaldo para processar criadores de software malicioso, desenvolvedores independentes e plataformas enfrentam riscos imediatos de responsabilização criminal."
+    "titulo": "Câmara aprova urgência para marco regulatório da inteligência artificial",
+    "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/camara-aprova-urgencia-de-projeto-que-regulamenta-ia-no-brasil/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_brasil.jpg",
+    "resumo": "A Câmara dos Deputados aprovou em dezesseis de abril o regime de urgência para o projeto de lei que regulamenta a inteligência artificial no Brasil. A iniciativa legislativa responde à pressão corporativa por segurança jurídica e obriga desenvolvedores a rotularem conteúdos sintéticos, revelarem bases de dados protegidas por direitos autorais e mitigarem riscos em sistemas críticos. O capital estrangeiro de big techs enfrenta agora travas operacionais e custos de conformidade mais elevados no mercado brasileiro."
    }
   ]
  }
