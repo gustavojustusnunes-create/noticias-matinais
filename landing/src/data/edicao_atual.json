@@ -1,35 +1,29 @@
 {
- "data": "2026-12-15",
- "data_extenso": "Terça-feira, 15 de Dezembro de 2026",
- "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
- "manchete": "Congresso eleva receita do Orçamento em R$ 15,1 bilhões",
+ "data": "2026-12-16",
+ "data_extenso": "Quarta-feira, 16 de Dezembro de 2026",
+ "editorial": "Sua dose diária de informação essencial, direto ao ponto.",
+ "manchete": "Brasil rejeita Declaração do Doral e se isola na cúpula do G20",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Congresso eleva receita do Orçamento em R$ 15,1 bilhões",
-    "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/img20261211110124930MED.jpg",
-    "resumo": "A Comissão Mista de Orçamento aprovou a revisão do relatório de receitas de 2027, incorporando R$ 15,1 bilhões adicionais provenientes de novas taxações. O reforço fiscal decorre da imposição de uma alíquota de 5% sobre plataformas digitais, da elevação da CSLL dos bancos para 25% e da taxação de aplicações financeiras antes isentas. O superávit primário projetado deve saltar para mais de R$ 30 bilhões, beneficiando o caixa do governo enquanto penaliza o setor financeiro e o mercado de capitais."
-   },
-   {
-    "titulo": "Fuga estrangeira e queda do minério pressionam Ibovespa para mínimas do ano",
-    "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-    "resumo": "O Ibovespa recuou 0,98%, aos 163.550 pontos, renovando a pontuação mínima desde janeiro sob forte desvalorização de 4,33% da Vale. O movimento reflete o recuo de mais de 3% no minério de ferro em Dalian e a fuga de R$ 10,4 bilhões em capital estrangeiro em dezembro, amplificada pelo compasso de espera institucional com as contas públicas. Exportadoras de commodities e o setor financeiro perdem tração, enquanto a sangria de recursos externos eleva o risco imediato de revisão dos prêmios de risco local."
+    "titulo": "Brasil rejeita Declaração do Doral e se isola na cúpula do G20",
+    "link": "https://www.infomoney.com.br/mundo/g20-brasil-foi-unico-dos-37-participantes-que-nao-assinou-declaracao-do-doral/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-14T172205Z_1588759743_RC2T7PAYX9W4_RTRMADP_3_G20-SUMMIT.jpg",
+    "resumo": "O Brasil recusou-se a assinar a Declaração do Doral, tornando-se a única delegação entre os 37 participantes da cúpula do G20 a rejeitar o documento final. O impasse decorreu da exclusão de salvaguardas sobre transição energética e compromissos climáticos fixados sob a presidência brasileira de 2024, diante da pauta restritiva promovida por Washington. O isolamento diplomático amplia o atrito bilateral com os Estados Unidos e eleva a incerteza sobre a atração de capitais externos vinculados à agenda verde."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "OpenAI Lança Ferramenta Skydive para Controle Autônomo de Desktops",
-    "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/openai-lanca-skydive-ferramenta-que-controla-o-computador-por-comandos-de-voz-e-texto/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/skydive-macos-dock-hover.jpg",
-    "resumo": "A OpenAI lançou nesta segunda-feira (14) o Skydive, interface de desktop que executa tarefas em computadores por comandos de voz e texto até 26 vezes mais rápido que versões anteriores. A arquitetura substitui capturas de tela estáticas por transmissão contínua de vídeo e áudio em tempo real, reduzindo o tempo de conclusão de tarefas no benchmark OSWorld 2.1 de onze para dois minutos. A tecnologia consolida a corrida por automação de fluxos de trabalho, ameaçando players tradicionais de software corporativo e elevando a pressão sobre os padrões globais de segurança operacional."
+    "titulo": "Pentágono solicita cinquenta bilhões de dólares para infraestrutura de inteligência artificial",
+    "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg",
+    "resumo": "O governo dos Estados Unidos solicitou ao Congresso cinquenta bilhões de dólares adicionais para expandir a capacidade de processamento de inteligência artificial do Pentágono. Os recursos visam contratar plataformas comerciais e construir centros de dados protegidos para operações militares sigilosas. A execução do plano enfrenta obstáculos orçamentários no Legislativo e barreiras técnicas na construção de instalações seguras, beneficiando grandes fornecedores de tecnologia e elevando o risco de atrasos na modernização das Forças Armadas."
    },
    {
-    "titulo": "Meta Planejou Gastar Milhões em Livros para Treinar IA",
-    "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/meta-queria-gastar-r-462-milhoes-em-livros-para-treinar-sua-ia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/meta-2.jpg",
-    "resumo": "A Meta desenvolveu o Projeto Vellum para adquirir e digitalizar milhões de livros físicos, destinando até 80 milhões de dólares para expandir o treinamento de seus modelos de inteligência artificial. A iniciativa ocorreu após entendimentos jurídicos distinguirem a legalidade do uso de obras adquiridas formalmente em relação a cópias piratas. Editoras e autores enfrentam perdas de controle patrimonial, enquanto a empresa consolida vantagens em infraestrutura de dados diante de restrições regulatórias."
+    "titulo": "União Europeia criminaliza desenvolvimento de IA voltada a abuso sexual infantil",
+    "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/ue-preve-prisao-para-quem-criar-imagens-de-abuso-infantil-com-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/abuso-infantil.jpg",
+    "resumo": "O Parlamento Europeu aprovou por 637 votos a dois a criminalização do desenvolvimento, adaptação ou posse de ferramentas de inteligência artificial voltadas à geração de abuso sexual infantil, com penas de até dois anos de prisão. A medida fecha lacunas do enquadramento penal diante da proliferação de modelos generativos de código aberto e estende os prazos de prescrição para até 32 anos. Enquanto autoridades ganham respaldo para processar criadores de software malicioso, desenvolvedores independentes e plataformas enfrentam riscos imediatos de responsabilização criminal."
    }
   ]
  }
