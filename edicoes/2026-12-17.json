@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-17",
+ "data_extenso": "Quinta-feira, 17 de Dezembro de 2026",
+ "editorial": "Sua dose diária de informação essencial, direto ao ponto.",
+ "manchete": "Ibovespa avança com blue chips apesar de alertas do Banco Central",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Ibovespa avança com blue chips apesar de alertas do Banco Central",
+    "link": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/07/ibovespa-acoes-alta.jpg",
+    "resumo": "O Ibovespa subiu 0,99% aos 165.200 pontos, sustentado pela alta de Petrobras e Vale. O movimento reflete uma recomposição tática de posições após um recuo de 9% em dezembro, impulsionada pelo apetite ao risco externo. Investidores ignoram a projeção do Banco Central de inflação acima da meta até 2029 e Selic a 12,75%, apostando que uma atividade mais fraca arrefecerá a demanda. O risco imediato reside na persistência inflacionária que mantenha o custo de capital elevado por mais tempo."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Câmara aprova regime de urgência para marco regulatório da inteligência artificial",
+    "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/camara-aprova-urgencia-de-projeto-que-regulamenta-ia-no-brasil/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_brasil.jpg",
+    "resumo": "A Câmara dos Deputados aprovou o regime de urgência para o projeto de lei que regulamenta o desenvolvimento e a operação de sistemas de inteligência artificial no Brasil. A movimentação acelera a tramitação de normas que exigem transparência corporativa, rotulagem de ferramentas generativas e o pagamento de direitos autorais pelo uso de conteúdos protegidos no treinamento de modelos. O risco regulatório imediato recai sobre empresas de tecnologia, que enfrentarão custos adicionais de conformidade e novas restrições legais para operar no mercado nacional."
+   },
+   {
+    "titulo": "Google lança Gemini Titanium focado em cibersegurança e falhas zero-day",
+    "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini_titanium.png",
+    "resumo": "O Google lançou o Gemini Titanium, modelo de inteligência artificial voltado à identificação e correção de falhas em softwares. A ferramenta surge diante da corrida armamentista digital, onde algoritmos avançados automatizam tanto ataques maliciosos quanto defesas corporativas. Durante testes iniciais de 48 horas, o sistema detectou mais de cem vulnerabilidades zero-day e cento e quarenta falhas no projeto Chromium. O risco imediato reside no monopólio dessa capacidade ofensiva por poucas corporações tecnológicas."
+   }
+  ]
+ }
+}

@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-17",
+  "data_extenso": "Quinta-feira, 17 de Dezembro de 2026",
+  "manchete": "Ibovespa avança com blue chips apesar de alertas do Banco Central",
+  "arquivo_html": "2026-12-17.html"
+ },
+ {
   "data": "2026-12-16",
   "data_extenso": "Quarta-feira, 16 de Dezembro de 2026",
   "manchete": "Nvidia lança modelo de IA focado em decisão automatizada",
@@ -352,11 +358,5 @@
   "data_extenso": "Sexta-feira, 16 de Outubro de 2026",
   "manchete": "Dólar: Estabilidade Pós-Pesquisa e Incerteza Fiscal",
   "arquivo_html": "2026-10-16.html"
- },
- {
-  "data": "2026-10-15",
-  "data_extenso": "Quinta-feira, 15 de Outubro de 2026",
-  "manchete": "Inflação ao produtor nos EUA acelera, superando projeções em setembro",
-  "arquivo_html": "2026-10-15.html"
  }
 ]
