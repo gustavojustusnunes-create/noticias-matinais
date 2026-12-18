@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-18",
+ "data_extenso": "Sexta-feira, 18 de Dezembro de 2026",
+ "editorial": "Uma curadoria exclusiva com os temas que mais importam para você hoje.",
+ "manchete": "Recorde de emendas orçamentárias e commodities deprimem Ibovespa para 164 mil pontos",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Recorde de emendas orçamentárias e commodities deprimem Ibovespa para 164 mil pontos",
+    "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Bolsa-Queda-Ibovespa-.jpg",
+    "resumo": "O Ibovespa recuou 0,53%, aos 164.122 pontos, pressionado pelas quedas de Petrobras e Vale aliadas à deterioração fiscal doméstica. A aprovação do Orçamento de 2027 pelo Congresso, que fixou um recorde de R$ 68,9 bilhões em emendas parlamentares e blindou repasses partidários, reduz a flexibilidade do Executivo diante do aperto monetário global. Essa rigidez penaliza fornecedores do setor público e construtoras devido ao risco iminente de contingenciamento em investimentos discricionários."
+   }
+  ],
+  "Geopolítica & Assuntos Globais": [
+   {
+    "titulo": "Congresso americano derruba veto de Trump sobre arquivos de Epstein",
+    "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "resumo": "A Câmara dos Representantes aprovou por 415 a 5 e o Senado por 98 a 1 a derrubada do veto de Donald Trump ao projeto que amplia o acesso aos arquivos de Jeffrey Epstein. A coalizão bipartidária foi motivada pela intensa pressão pública e por exigências de transparência de vítimas e governos estaduais. O movimento expõe a vulnerabilidade política da liderança republicana, elevando o risco de atritos legislativos permanentes em pautas de fiscalização e imunidade institucional."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Google paga US$ 1 bilhão após ignorar alertas sobre Gemini",
+    "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/google_justica.jpg",
+    "resumo": "A Comissão Federal de Comércio dos Estados Unidos multou o Google em US$ 1 bilhão por disponibilizar o assistente Gemini a menores de 13 anos sem proteções adequadas. Documentos internos revelam que executivos priorizaram a expansão da base de usuários em detrimento de alertas de funcionários sobre falhas de segurança e resistência parental. A decisão expõe os riscos reputacionais e financeiros das gigantes tecnológicas na corrida pela adoção precoce de inteligência artificial."
+   },
+   {
+    "titulo": "Meta enfrenta denúncia na Senacon por imposição do agente Muse",
+    "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/muse-1.jpg",
+    "resumo": "A organização CTRL+Z protocolou denúncia na Senacon contra a Meta por integrar o agente de inteligência artificial Muse no WhatsApp e Instagram sem consentimento prévio. A estratégia de distribuição força a adoção do serviço ao dificultar a remoção de atalhos e ignorar a recusa do usuário. A conduta infringe o Código de Defesa do Consumidor por configurar prática abusiva e expõe dados sensíveis ao treinamento algorítmico sem auditoria regulatória prévia."
+   }
+  ]
+ }
+}
