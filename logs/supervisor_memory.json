@@ -1,8 +1,5 @@
 {
     "imagens_recentes": [
-        "https://olhardigital.com.br/wp-content/uploads/2026/11/openai-livros.jpg",
-        "https://www.infomoney.com.br/wp-content/uploads/2026/11/476021145.jpg",
-        "https://ichef.bbci.co.uk/news/1200/branded_portuguese/1b90/live/7378ca40-e689-11f1-99a1-253766e7ad8b.png",
         "https://www.infomoney.com.br/wp-content/uploads/2026/11/Durigan-Itau.jpg",
         "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e34a/live/141aa020-e6be-11f1-a023-d502158f79f8.jpg",
         "https://olhardigital.com.br/wp-content/uploads/2026/11/grok.jpg",
@@ -49,7 +46,10 @@
         "https://olhardigital.com.br/wp-content/uploads/2026/12/casa_branca_ia.jpg",
         "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-5.jpg",
         "https://www.infomoney.com.br/wp-content/uploads/2026/07/ibovespa-acoes-alta.jpg",
-        "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_brasil.jpg"
+        "https://olhardigital.com.br/wp-content/uploads/2026/12/ia_brasil.jpg",
+        "https://www.infomoney.com.br/wp-content/uploads/2026/08/Bolsa-Queda-Ibovespa-.jpg",
+        "https://ichef.bbci.co.uk/news/1200/branded_portuguese/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+        "https://olhardigital.com.br/wp-content/uploads/2026/12/google_justica.jpg"
     ],
     "erros": [
         {
