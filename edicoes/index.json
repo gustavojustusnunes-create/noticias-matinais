@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-19",
+  "data_extenso": "Sábado, 19 de Dezembro de 2026",
+  "manchete": "Alemanha e França dividem controle estatal paritário da fabricante bélica KNDS",
+  "arquivo_html": "2026-12-19.html"
+ },
+ {
   "data": "2026-12-18",
   "data_extenso": "Sexta-feira, 18 de Dezembro de 2026",
   "manchete": "Recorde de emendas orçamentárias e commodities deprimem Ibovespa para 164 mil pontos",
@@ -352,11 +358,5 @@
   "data_extenso": "Domingo, 18 de Outubro de 2026",
   "manchete": "Trump suspende sanções russas: reavaliação estratégica em meio à crise ucraniana",
   "arquivo_html": "2026-10-18.html"
- },
- {
-  "data": "2026-10-17",
-  "data_extenso": "Sábado, 17 de Outubro de 2026",
-  "manchete": "FMI Alerta para Vulnerabilidade Fiscal Global e Pede Apoio Urgente",
-  "arquivo_html": "2026-10-17.html"
  }
 ]
