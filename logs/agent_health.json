@@ -1,5 +1,5 @@
 {
-    "timestamp_scan": "2026-12-19T12:06:44.408622-03:00",
+    "timestamp_scan": "2026-12-19T18:35:59.789628-03:00",
     "data_hoje": "2026-12-19",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
@@ -22,8 +22,8 @@
         },
         "instagram": {
             "nome": "Instagram Daily Posts",
-            "status": "SCHEDULED",
-            "detalhe": "Aguardando horário agendado (09:15 BRT).",
+            "status": "PENDING",
+            "detalhe": "Ainda não postou a edição de hoje (2026-12-19).",
             "ultima_edicao": "2026-11-18",
             "horario_previsto": "09:15 BRT"
         },
@@ -38,7 +38,7 @@
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-12-19 12:06 BRT",
+            "ultimo_scan": "2026-12-19 18:35 BRT",
             "incidentes_abertos": 0
         }
     }
