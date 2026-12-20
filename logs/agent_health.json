@@ -1,6 +1,6 @@
 {
-    "timestamp_scan": "2026-12-19T18:35:59.789628-03:00",
-    "data_hoje": "2026-12-19",
+    "timestamp_scan": "2026-12-20T12:23:56.643106-03:00",
+    "data_hoje": "2026-12-20",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
     "auto_recuperacoes": [],
@@ -9,7 +9,7 @@
             "nome": "All News Journal (Edição Diária)",
             "status": "ONLINE",
             "detalhe": "Edição publicada com sucesso (3 notícias).",
-            "ultima_edicao": "2026-12-19",
+            "ultima_edicao": "2026-12-20",
             "horario_previsto": "05:20 BRT",
             "total_itens": 3
         },
@@ -22,8 +22,8 @@
         },
         "instagram": {
             "nome": "Instagram Daily Posts",
-            "status": "PENDING",
-            "detalhe": "Ainda não postou a edição de hoje (2026-12-19).",
+            "status": "SCHEDULED",
+            "detalhe": "Aguardando horário agendado (09:15 BRT).",
             "ultima_edicao": "2026-11-18",
             "horario_previsto": "09:15 BRT"
         },
@@ -38,7 +38,7 @@
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-12-19 18:35 BRT",
+            "ultimo_scan": "2026-12-20 12:23 BRT",
             "incidentes_abertos": 0
         }
     }
