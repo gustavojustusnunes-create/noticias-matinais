@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-21",
+ "data_extenso": "Segunda-feira, 21 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Estoque de CDBs supera R$ 3 trilhões na B3",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Estoque de CDBs supera R$ 3 trilhões na B3",
+    "link": "https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Moedas-douradas-em-ascensao.jpg",
+    "resumo": "O estoque de Certificados de Depósito Bancário atingiu R$ 3,107 trilhões em novembro, alta de 10,6% em doze meses, consolidando trinta porcento da renda fixa na B3. O avanço reflete a preferência por instrumentos de captação tradicional diante de ajustes regulatórios que comprimiram a emissão de Letras de Crédito do Agronegócio. Bancos comerciais garantem liquidez interna enquanto o investidor pessoa física assume maior exposição ao risco de crédito corporativo e soberano."
+   },
+   {
+    "titulo": "STF adia cobrança de tributos da reforma tributária para março de 2027",
+    "link": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg",
+    "resumo": "O ministro Dias Toffoli homologou acordo que adia para 1º de março de 2027 o início da cobrança da CBS, do IBS e do Imposto Seletivo. A postergação atende a demandas do setor produtivo diante da lentidão na publicação de normas e da impreparação tecnológica corporativa, evidenciada por pesquisa setorial. A medida reduz a arrecadação federal em até R$ 16,9 bilhões, exigindo ajustes no Orçamento e priorizando a orientação fiscal inicial."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Senado americano aprova cerco a chips de IA para a China",
+    "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/eua-aprovam-medidas-para-limitar-acesso-da-china-a-chips-de-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-de-ia.jpg",
+    "resumo": "O Senado dos Estados Unidos aprovou por unanimidade um pacote de três medidas para bloquear a exportação de chips avançados de inteligência artificial e impedir desvios comerciais para a China. A ofensiva legislativa responde a falhas de fiscalização e operações de intermediárias na Ásia, como o envio de quase doze bilhões de dólares em semicondutores da Nvidia. Fabricantes globais enfrentam aperto regulatório severo, enquanto Pequim perde acesso direto a infraestrutura computacional crítica."
+   },
+   {
+    "titulo": "Senadores dos EUA exigem bloqueio da compra da Hugging Face",
+    "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/compra-da-hugging-face-pela-nvidia-preocupa-senadores-dos-eua/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-hugging-face.jpg",
+    "resumo": "Senadores democratas dos Estados Unidos solicitaram ao Departamento de Justiça o bloqueio da aquisição da plataforma Hugging Face pela Nvidia, avaliada em treze bilhões de dólares. O movimento decorre da tentativa de conter o monopólio da fabricante de chips na camada de software e inteligência artificial. Concorrentes menores perdem espaço regulatório, enquanto o risco imediato reside no veto antitruste semelhante ao fracassado negócio com a britânica Arm Holdings."
+   }
+  ]
+ }
+}
