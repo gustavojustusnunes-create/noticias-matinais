@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "last_updated": "2026-12-21T15:08:07.096570-03:00",
+  "last_updated": "2026-12-21T15:20:06.870288-03:00",
   "active_run_state": {
     "status": "IDLE",
     "current_active_node": "planner",
@@ -8,7 +8,7 @@
     "word_count": 0,
     "retry_count": 0,
     "hitl_approved": false,
-    "last_updated": "2026-12-21T15:08:07.096540-03:00",
+    "last_updated": "2026-12-21T15:20:06.870260-03:00",
     "selected_story_title": null
   },
   "clusters": [
@@ -83,7 +83,7 @@
       "id": "__start__",
       "is_hitl_gate": false,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true
     },
     {
@@ -114,7 +114,7 @@
       "id": "planner",
       "is_hitl_gate": false,
       "is_active": true,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true
     },
     {
@@ -148,7 +148,7 @@
       "id": "writer",
       "is_hitl_gate": false,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true,
       "runtime_retry_count": 0
     },
@@ -184,7 +184,7 @@
       "id": "critic",
       "is_hitl_gate": false,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true,
       "runtime_word_count": 0,
       "runtime_is_approved": false
@@ -212,7 +212,7 @@
       "id": "multichannel_fanout",
       "is_hitl_gate": false,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true
     },
     {
@@ -245,7 +245,7 @@
       "id": "dispatcher",
       "is_hitl_gate": true,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true
     },
     {
@@ -275,7 +275,7 @@
       "id": "__end__",
       "is_hitl_gate": false,
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true
     },
     {
@@ -305,7 +305,7 @@
       },
       "id": "hitl_gate",
       "is_active": false,
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true,
       "runtime_hitl_approved": false,
       "is_locked": true
@@ -337,7 +337,7 @@
         "x": 890,
         "y": 380
       },
-      "file_mtime": "2026-12-21T14:58:19.339138-03:00",
+      "file_mtime": "2026-12-21T15:03:47.238583-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -366,7 +366,7 @@
         "x": 890,
         "y": 185
       },
-      "file_mtime": "2026-12-21T14:58:19.238592-03:00",
+      "file_mtime": "2026-12-21T15:03:47.156129-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -396,7 +396,7 @@
         "x": 1150,
         "y": 185
       },
-      "file_mtime": "2026-12-21T14:58:20.006586-03:00",
+      "file_mtime": "2026-12-21T15:20:03.722931-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -425,7 +425,7 @@
         "x": 1360,
         "y": 185
       },
-      "file_mtime": "2026-12-21T14:58:19.238592-03:00",
+      "file_mtime": "2026-12-21T15:03:47.156129-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -483,7 +483,7 @@
         "x": 70,
         "y": 710
       },
-      "file_mtime": "2026-12-21T14:58:20.009913-03:00",
+      "file_mtime": "2026-12-21T15:03:47.762916-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -512,7 +512,7 @@
         "x": 290,
         "y": 710
       },
-      "file_mtime": "2026-12-21T14:58:19.908117-03:00",
+      "file_mtime": "2026-12-21T15:03:47.684916-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -541,7 +541,7 @@
         "x": 510,
         "y": 710
       },
-      "file_mtime": "2026-12-21T14:58:19.890913-03:00",
+      "file_mtime": "2026-12-21T15:03:47.671915-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -570,7 +570,7 @@
         "x": 730,
         "y": 710
       },
-      "file_mtime": "2026-12-21T14:58:20.006913-03:00",
+      "file_mtime": "2026-12-21T15:03:47.760397-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -599,7 +599,7 @@
         "x": 950,
         "y": 710
       },
-      "file_mtime": "2026-12-21T14:58:20.010913-03:00",
+      "file_mtime": "2026-12-21T15:03:47.762916-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -629,7 +629,7 @@
         "x": 1215,
         "y": 715
       },
-      "file_mtime": "2026-12-21T14:58:20.006094-03:00",
+      "file_mtime": "2026-12-21T15:03:47.760033-03:00",
       "file_exists": true,
       "is_active": false
     },
@@ -660,7 +660,7 @@
         "x": 1460,
         "y": 715
       },
-      "file_mtime": "2026-12-21T14:58:19.238912-03:00",
+      "file_mtime": "2026-12-21T15:03:47.156129-03:00",
       "file_exists": true,
       "is_active": false
     }
