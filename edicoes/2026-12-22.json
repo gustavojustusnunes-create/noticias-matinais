@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-22",
+ "data_extenso": "Terça-feira, 22 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Queda do minério de ferro pressiona margens de mineradoras brasileiras",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Queda do minério de ferro pressiona margens de mineradoras brasileiras",
+    "link": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/06/Captura-de-tela-2024-06-03-081823.png",
+    "resumo": "O contrato futuro do minério de ferro atingiu US$ 85 a tonelada na Bolsa de Cingapura, menor patamar desde novembro de 2022. A descompressão decorre do excedente de estoques portuários na China conjugado com a expansão da oferta global, puxada por novos projetos e metas de embarque. Com custos marginais elevados na Bacia do Atlântico, produtoras brasileiras como a CSN Mineração enfrentam inviabilidade operacional iminente, enquanto a Vale absorve perdas sistêmicas na cadeia."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Anthropic lança Claude 5.6 com foco em modelagem tridimensional",
+    "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-opus-sonnet.jpg",
+    "resumo": "A Anthropic lançou nesta segunda-feira (21) os modelos Claude Opus 5.6 e Sonnet 5.6, introduzindo a ferramenta Claude 3D Builds para criação de objetos tridimensionais via texto. O movimento responde à pressão competitiva por capacidades avançadas de raciocínio espacial e programação autônoma. No teste de auditoria documental, o Sonnet 5.6 identificou 94 por cento dos erros, superando a versão anterior. A expansão eleva o custo computacional de inferência, testando a margem operacional da empresa frente aos rivais estabelecidos no mercado."
+   },
+   {
+    "titulo": "EUA Submetem Brasil a Licenciamento para Chips de Inteligência Artificial",
+    "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/por-que-os-eua-impuseram-restricoes-ao-brasil-por-chips-de-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/brasil-ia.jpg",
+    "resumo": "Os Estados Unidos exigiram autorização prévia para a exportação de semicondutores avançados de inteligência artificial ao Brasil, agrupado entre nações com risco crítico de desvio tecnológico. A medida preventiva decorre do temor de que a infraestrutura de data centers em desenvolvimento por empresas chinesas no território brasileiro sirva para burlar sanções de capacidade computacional. O risco imediato recai sobre o encarecimento de projetos locais de infraestrutura digital e o estrangulamento de parcerias tecnológicas com Pequim."
+   }
+  ]
+ }
+}

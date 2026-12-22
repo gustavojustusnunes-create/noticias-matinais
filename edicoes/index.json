@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-22",
+  "data_extenso": "Terça-feira, 22 de Dezembro de 2026",
+  "manchete": "Queda do minério de ferro pressiona margens de mineradoras brasileiras",
+  "arquivo_html": "2026-12-22.html"
+ },
+ {
   "data": "2026-12-21",
   "data_extenso": "Segunda-feira, 21 de Dezembro de 2026",
   "manchete": "Estoque de CDBs supera R$ 3 trilhões na B3",
@@ -352,11 +358,5 @@
   "data_extenso": "Quarta-feira, 21 de Outubro de 2026",
   "manchete": "Mercado de DIs: Queda Reflete Eleição e Cenário Global",
   "arquivo_html": "2026-10-21.html"
- },
- {
-  "data": "2026-10-20",
-  "data_extenso": "Terça-feira, 20 de Outubro de 2026",
-  "manchete": "Juros do Tesouro Caem: Eleições e Risco Político Reduzido",
-  "arquivo_html": "2026-10-20.html"
  }
 ]
