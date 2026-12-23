@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-23",
+  "data_extenso": "Quarta-feira, 23 de Dezembro de 2026",
+  "manchete": "Trabuco define equipe econômica com Salto, Pessôa e Carvalho",
+  "arquivo_html": "2026-12-23.html"
+ },
+ {
   "data": "2026-12-22",
   "data_extenso": "Terça-feira, 22 de Dezembro de 2026",
   "manchete": "Queda do minério de ferro pressiona margens de mineradoras brasileiras",
@@ -352,11 +358,5 @@
   "data_extenso": "Quinta-feira, 22 de Outubro de 2026",
   "manchete": "Juros Futuros: Eleição e Petróleo Elevam Risco Fiscal e Inflacionário",
   "arquivo_html": "2026-10-22.html"
- },
- {
-  "data": "2026-10-21",
-  "data_extenso": "Quarta-feira, 21 de Outubro de 2026",
-  "manchete": "Mercado de DIs: Queda Reflete Eleição e Cenário Global",
-  "arquivo_html": "2026-10-21.html"
  }
 ]
