@@ -1,0 +1,75 @@
+{
+  "Mercado & Bolsa": [
+    {
+      "titulo": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
+      "link": "https://www.moneytimes.com.br/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027-lils/",
+      "resumo": "O índice de preços de gastos com consumo pessoal dos Estados Unidos avançou 3,8% em doze meses até novembro, enquanto o núcleo do PCE acelerou para 3,4%. A resiliência do mercado de trabalho e a inflação subjacente mantêm o Federal Reserve inclinado a novas elevações de juros em 2027. Executivos enfrentam custos de captação elevados, penalizando ativos de risco enquanto o banco central busca ancorar os preços à meta de 2%.",
+      "imagem": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800&sig=0_198",
+      "fonte": "Money Times",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips",
+      "link": "https://www.moneytimes.com.br/wall-street-abertura-23-12-26-lils/",
+      "resumo": "O S&P 500 operava estável aos 7.317 pontos e o Nasdaq recuava 0,06% nesta sessão, pressionados pelo impasse na sanção da lei de restrição de exportação de chips avançados para a China. A inflação medida pelo PCE subiu 3,8% em novembro, superando a expectativa de 3,7% e consolidando a probabilidade de 85% de alta de juros pelo Federal Reserve em janeiro. Gigantes de tecnologia perdem margens, enquanto o risco de aperto monetário prolongado restringe o apetite global por ativos de risco.",
+      "imagem": "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&q=80&w=800&sig=1_486",
+      "fonte": "Money Times",
+      "data": "2026-12-23"
+    }
+  ],
+  "Empresas & Negócios": [
+    {
+      "titulo": "Grupo Santa Fé, de grãos e pecuária de corte, pede recuperação judicial",
+      "link": "https://www.moneytimes.com.br/grupo-santa-fe-de-graos-e-pecuaria-de-corte-pede-recuperacao-judicial/",
+      "resumo": "O Grupo Santa Fé, tradicional conglomerado agropecuário controlado pela família Merola em Goiás, protocolou pedido de recuperação judicial em 9 de dezembro, após o fracasso de uma tentativa anterior de renegociação extrajudicial. A solicitação abrange duas empresas do grupo, uma holding e os produtores rurais Ricardo de Castro Merola e Pedro Ribeiro Merola. A derrocada financeira aprofunda-se após o grupo ter concluído, em 2025, um plano extrajudicial para repactuar cerca de R$ 191,2 milhões em débitos, que estipulava carência de 18 meses e prazo de até dez anos para quitação, termos que se mostraram insustentáveis diante do agravamento operacional.\n\nCom raízes que remetem a 1933, o conglomerado ganhou relevância nacional na pecuária de corte intensiva, registrando confinamento de 51 mil cabeças de gado em 2022, além do cultivo de grãos e pluma em aproximadamente 8,5 mil hectares. A administradora judicial Guardians identificou a Fazenda Santa Fé, situada em Santa Helena de Goiás, como o núcleo operacional, atestando o cultivo atual de soja em 111,12 hectares irrigados. Contudo, a continuidade das atividades enfrenta severos riscos jurídicos e patrimoniais, evidenciados por uma disputa com a Riza Securitizadora. A Justiça autorizou a transferência de uma fazenda dada em garantia à securitizadora, embora a posse permaneça sob litígio, enquanto o grupo questiona a dedução de um aporte de R$ 2,11 milhões realizado pela Santa Efigênia Agropecuária.\n\nO pedido de recuperação judicial ainda aguarda processamento definitivo, estando condicionado à apresentação de documentação complementar pelos devedores. O caso ilustra a vulnerabilidade do agronegócio de médio e grande porte frente à volatilidade das commodities, aos custos elevados de insumos e ao endividamento estrutural, impondo cautela aos credores e securitizadoras expostos ao risco de crédito rural no Centro-Oeste.",
+      "imagem": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800&sig=0_244",
+      "fonte": "Money Times Empresas",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões",
+      "link": "https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/",
+      "resumo": "A Axia Energia aprovou o resgate integral de 44,5 milhões de ações preferenciais classe C por R$ 2,2 bilhões, fixando o pagamento em R$ 49,97 por papel. A operação visa simplificar a estrutura de capital e eliminar o overhang associado a essa classe de ativos na B3. Acionistas poderão optar pela conversão em ações ordinárias na proporção de um para um até janeiro de 2027, reduzindo potenciais conflitos societários e conferindo maior previsibilidade à liquidez dos papéis AXIA3.",
+      "imagem": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800&sig=1_503",
+      "fonte": "Money Times Empresas",
+      "data": "2026-12-23"
+    }
+  ],
+  "Macroeconomia": [
+    {
+      "titulo": "Paulo Guedes é indiciado pela PF em investigação sobre fraudes em criptomoedas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml",
+      "resumo": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes e outras 14 pessoas por crimes contra o sistema financeiro em investigação sobre fraudes com criptomoedas. A medida ocorre enquanto Banco Central e Comissão de Valores Mobiliários intensificam o escrutínio regulatório sobre ativos digitais no país. Fintecosempresasenfrentamcustosdeconformidadeelevenção de riscos institucionais, gerando volatilidade para o setor de inovação financeira.",
+      "imagem": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800&sig=0_781",
+      "fonte": "Folha Mercado",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Documentos de poupanças de escravizados serão digitalizados pelo Arquivo Nacional",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/documentos-de-poupancas-de-escravizados-serao-digitalizados-pelo-arquivo-nacional.shtml",
+      "resumo": "A Caixa Econômica Federal e o Arquivo Nacional firmaram um acordo de cooperação técnica para viabilizar a preservação e a digitalização de registros históricos referentes a contas de poupança de pessoas escravizadas e libertas durante o século dezenove. A iniciativa institucional visa resgatar acervos documentais custodiados pela instituição financeira que remontam ao período imperial brasileiro, permitindo o acesso público e acadêmico a dados econômicos fundamentais para a reconstrução da historiografia financeira nacional. Do ponto de vista estrutural, a parceria garante a salvaguarda de documentos que registram transações monetárias, saldos e movimentações de uma parcela da população marginalizada pelo sistema financeiro da época.\n\nPara o mercado corporativo e o setor de investimentos, a abertura desses arquivos possui relevância na análise sociológica e na compreensão da formação do capital e da poupança interna no Brasil pré-abolicionista. Embora a iniciativa não gere impacto financeiro imediato sobre os balanços patrimoniais ou sobre o valor de mercado de ativos negociados na bolsa de valores, ela atende a demandas crescentes de transparência histórica e governança corporativa em instituições seculares. A recuperação desses registros consolida o papel do Arquivo Nacional na custódia da memória econômica do país, fornecendo subsídios quantitativos e qualitativos para pesquisas acadêmicas nas áreas de história econômica e desenvolvimento social.",
+      "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800&sig=1_454",
+      "fonte": "Folha Mercado",
+      "data": "2026-12-23"
+    }
+  ],
+  "Cripto & FinTechs": [
+    {
+      "titulo": "Bitcoin (BTC) sobe forte com alívio de ‘medo quântico’; veja preços das criptomoedas hoje (23)",
+      "link": "https://www.moneytimes.com.br/bitcoin-btc-sobe-forte-com-alivio-de-medo-quantico-veja-precos-das-criptomoedas-hoje-23-igdl/",
+      "resumo": "O Bitcoin subiu 4,4% nas últimas 24 horas, atingindo US$ 46.900, impulsionado por relatórios da Anthropic que afastaram riscos quânticos na criptografia. A alta ocorreu enquanto o índice PCE avançou 3,8% em doze meses nos Estados Unidos, mantendo a pressão dos juros elevados do Federal Reserve sobre ativos de risco. O movimento elevou o Ethereum a US$ 1.507, enquanto investidores monitoram a persistência inflacionária e a atratividade da renda fixa.",
+      "imagem": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&q=80&w=800&sig=0_974",
+      "fonte": "Money Times Cripto",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "BC diz que atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+      "link": "https://www.moneytimes.com.br/bc-diz-que-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos-fets/",
+      "resumo": "O Banco Central e a Comissão de Valores Mobiliários anunciaram uma atuação conjunta para regular criptoativos e ativos tokenizados no Brasil, com o envio de observadores ao Programa Piloto DLT da CVM. Essa convergência responde à expansão das redes blockchain, buscando mitigar riscos sistêmicos e evitar sobreposições normativas em um mercado em rápida digitalização. Bancos tradicionais ganham previsibilidade jurídica, enquanto fintechs enfrentam barreiras mais rigorosas de conformidade regulatória imediata.",
+      "imagem": "https://images.unsplash.com/photo-1622630998477-20b41cd0e0b2?auto=format&fit=crop&q=80&w=800&sig=1_743",
+      "fonte": "Money Times Cripto",
+      "data": "2026-12-23"
+    }
+  ],
+  "data": "2026-12-23"
+}
