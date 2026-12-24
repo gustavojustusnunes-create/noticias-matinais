@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-24",
+ "data_extenso": "Quinta-feira, 24 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "Ministério da Fazenda consolida regras do Propag para dívidas estaduais",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Ministério da Fazenda consolida regras do Propag para dívidas estaduais",
+    "link": "https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/09/52631336512-eef0b98938-o.webp",
+    "resumo": "O Ministério da Fazenda publicou portaria reunindo as normas do Programa de Pleno Pagamento das Dívidas dos Estados, permitindo amortizações via transferência de ativos até dezembro de 2026. A medida responde à pressão fiscal dos governos regionais e estabelece limites atrelados ao IPCA para o crescimento das despesas primárias. O Tesouro Nacional assume o controle dos fluxos financeiros, penalizando com revisão de encargos os Estados que descumprirem as metas fiscais consecutivas."
+   },
+   {
+    "titulo": "Itaú injeta R$ 3,2 bilhões na Equatorial Distribuição",
+    "link": "https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/06/Equatorial_Piaui_Sede_Divulgacao-7.jpg",
+    "resumo": "O conselho da Equatorial aprovou a subscrição de R$ 3,2 bilhões pelo Itaú Unibanco na Equatorial Distribuição, garantindo ao banco uma fatia de 14,06% do capital social. A operação reforça a estrutura de capital da concessionária em meio a custos elevados de expansão e exigências de liquidez do setor elétrico. Com o aporte, o Itaú consolida sua exposição ao segmento regulado, enquanto a Equatorial dilui riscos de endividamento de curto prazo."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Restrições dos EUA a chips da Nvidia enfrentam barreiras asiáticas",
+    "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/restricoes-dos-eua-a-chips-avancados-da-nvidia-enfrentam-obstaculos/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/chip-de-ia-2.jpg",
+    "resumo": "Os Estados Unidos impuseram restrições à venda de chips avançados de inteligência artificial da Nvidia a países como Singapura, Malásia, Tailândia, Indonésia e Brasil. A rápida expansão de centros de dados no sudeste asiático e a complexidade logística para inspecionar racks de servidores com 72 chips facilitam o desvio de hardware para o mercado chinês. Fabricantes de semicondutores perdem mercado na China, enquanto o contrabando regional burla a fiscalização alfandegária e desafia a eficácia das sanções norte-americanas."
+   },
+   {
+    "titulo": "OpenAI defende criação de agência federal para supervisionar inteligência artificial",
+    "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2024/12/shutterstock_2366323229-scaled-e1739026609928.jpg",
+    "resumo": "O CEO da OpenAI, Sam Altman, propôs em dezembro de 2026 a criação de uma agência federal nos Estados Unidos para supervisionar modelos avançados de inteligência artificial. A iniciativa busca conter riscos catastróficos e estabelecer limites de capacidade computacional antes que os sistemas superem o controle humano. Gigantes do setor com recursos massivos ganham barreiras regulatórias para frear concorrentes menores, enquanto o risco imediato recrudesce sobre a liberdade de desenvolvimento dos laboratórios independentes."
+   }
+  ]
+ }
+}

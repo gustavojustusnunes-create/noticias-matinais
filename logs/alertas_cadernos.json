@@ -159,5 +159,19 @@
       "Fachin recebe alta após passar noite internado em hospital de Brasília"
     ],
     "timestamp": "2026-12-16T16:22:25.334864-03:00"
+  },
+  {
+    "data": "2026-12-24",
+    "caderno": "Geopolítica & Assuntos Globais",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 13 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 4.0/10.",
+    "exemplos_descartados": [
+      "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
+      "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
+      "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+      "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender"
+    ],
+    "timestamp": "2026-12-24T12:46:45.851159-03:00"
   }
 ]

@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-24",
+  "data_extenso": "Quinta-feira, 24 de Dezembro de 2026",
+  "manchete": "Ministério da Fazenda consolida regras do Propag para dívidas estaduais",
+  "arquivo_html": "2026-12-24.html"
+ },
+ {
   "data": "2026-12-23",
   "data_extenso": "Quarta-feira, 23 de Dezembro de 2026",
   "manchete": "Trabuco define equipe econômica com Salto, Pessôa e Carvalho",
@@ -352,11 +358,5 @@
   "data_extenso": "Sexta-feira, 23 de Outubro de 2026",
   "manchete": "Bradesco: Lucro Cresce, Mas Inadimplência e Qualidade de Ativos Preocupam",
   "arquivo_html": "2026-10-23.html"
- },
- {
-  "data": "2026-10-22",
-  "data_extenso": "Quinta-feira, 22 de Outubro de 2026",
-  "manchete": "Juros Futuros: Eleição e Petróleo Elevam Risco Fiscal e Inflacionário",
-  "arquivo_html": "2026-10-22.html"
  }
 ]
