@@ -1,5 +1,5 @@
 {
-    "timestamp_scan": "2026-12-26T12:49:36.281438-03:00",
+    "timestamp_scan": "2026-12-26T19:16:19.325750-03:00",
     "data_hoje": "2026-12-26",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
@@ -38,7 +38,7 @@
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2026-12-26 12:49 BRT",
+            "ultimo_scan": "2026-12-26 19:16 BRT",
             "incidentes_abertos": 0
         }
     }
