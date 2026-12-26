@@ -173,5 +173,19 @@
       "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender"
     ],
     "timestamp": "2026-12-24T12:46:45.851159-03:00"
+  },
+  {
+    "data": "2026-12-26",
+    "caderno": "Macroeconomia & Mercados",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 9 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 5.5/10.",
+    "exemplos_descartados": [
+      "Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas",
+      "Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio",
+      "Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo",
+      "Onda de frio no Japão obriga o cancelamento de 117 voos das principais cias. aéreas",
+      "Trinidad e Tobago e Colômbia reforçam pressão diplomática contra Cuba"
+    ],
+    "timestamp": "2026-12-26T11:59:00.533588-03:00"
   }
 ]

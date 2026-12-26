@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-26",
+  "data_extenso": "Sábado, 26 de Dezembro de 2026",
+  "manchete": "Oracle condiciona expansão em inteligência artificial aos repasses da OpenAI",
+  "arquivo_html": "2026-12-26.html"
+ },
+ {
   "data": "2026-12-25",
   "data_extenso": "Sexta-feira, 25 de Dezembro de 2026",
   "manchete": "Dependência de Capital Estrangeiro Eleva Vulnerabilidade da B3 para 2027",
@@ -352,11 +358,5 @@
   "data_extenso": "Domingo, 25 de Outubro de 2026",
   "manchete": "Moonshot AI restringe modelo Kimi K3.1 Pro por risco cibernético",
   "arquivo_html": "2026-10-25.html"
- },
- {
-  "data": "2026-10-24",
-  "data_extenso": "Sábado, 24 de Outubro de 2026",
-  "manchete": "BC regula crédito Pix para proteger consumidores",
-  "arquivo_html": "2026-10-24.html"
  }
 ]
