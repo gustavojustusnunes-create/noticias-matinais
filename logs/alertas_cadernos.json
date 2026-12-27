@@ -187,5 +187,18 @@
       "Trinidad e Tobago e Colômbia reforçam pressão diplomática contra Cuba"
     ],
     "timestamp": "2026-12-26T11:59:00.533588-03:00"
+  },
+  {
+    "data": "2026-12-27",
+    "caderno": "Macroeconomia & Mercados",
+    "status": "SUPPRESSED",
+    "motivo": "Nenhuma das 4 matérias coletadas atingiu o padrão de relevância analítica (nota de corte 8.0/10). Maior nota alcançada: 4.5/10.",
+    "exemplos_descartados": [
+      "Brasil é um país bom ou ótimo para viver para 52% da população, diz Datafolha",
+      "Queda de balão provoca incêndio em terminal de ônibus na zona leste de SP",
+      "Onda de calor persiste e 5 Estados terão alertas para baixa umidade e tempestades",
+      "Forças de Israel fazem novos ataques contra o Hezbollah no Líbano"
+    ],
+    "timestamp": "2026-12-27T12:29:32.452531-03:00"
   }
 ]
