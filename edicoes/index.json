@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-27",
+  "data_extenso": "Domingo, 27 de Dezembro de 2026",
+  "manchete": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
+  "arquivo_html": "2026-12-27.html"
+ },
+ {
   "data": "2026-12-26",
   "data_extenso": "Sábado, 26 de Dezembro de 2026",
   "manchete": "Oracle condiciona expansão em inteligência artificial aos repasses da OpenAI",
@@ -352,11 +358,5 @@
   "data_extenso": "Segunda-feira, 26 de Outubro de 2026",
   "manchete": "Dólar dispara 9% no primeiro pregão após eleição presidencial",
   "arquivo_html": "2026-10-26.html"
- },
- {
-  "data": "2026-10-25",
-  "data_extenso": "Domingo, 25 de Outubro de 2026",
-  "manchete": "Moonshot AI restringe modelo Kimi K3.1 Pro por risco cibernético",
-  "arquivo_html": "2026-10-25.html"
  }
 ]

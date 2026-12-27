@@ -1,15 +1,15 @@
 {
- "data": "2026-12-26",
- "data_extenso": "Sábado, 26 de Dezembro de 2026",
- "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
- "manchete": "Oracle condiciona expansão em inteligência artificial aos repasses da OpenAI",
+ "data": "2026-12-27",
+ "data_extenso": "Domingo, 27 de Dezembro de 2026",
+ "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
+ "manchete": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
  "cadernos": {
-  "Fronteira Tecnológica & IA": [
+  "Macroeconomia & Mercados": [
    {
-    "titulo": "Oracle condiciona expansão em inteligência artificial aos repasses da OpenAI",
-    "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-oracle.jpg",
-    "resumo": "A Oracle garantiu financiamento para sua infraestrutura de inteligência artificial até 2030, embora metade de seus contratos futuros dependa diretamente dos pagamentos da OpenAI, sua principal cliente no setor. Com planos de gastar cerca de US$ 750 bilhões em capacidade computacional até o fim da década, a OpenAI enfrenta consumo acelerado de caixa e receitas abaixo das metas. A concentração de risco ameaça fornecedores como Oracle, Microsoft e Amazon, exigindo monitoramento rigoroso sobre a solvência da desenvolvedora."
+    "titulo": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
+    "link": "https://www.infomoney.com.br/mundo/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-eua/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T084313Z_232863446_RC25Y5AG9MO8_RTRMADP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.jpg",
+    "resumo": "O Ministério do Comércio da China concluiu neste domingo duas investigações sobre barreiras comerciais impostas pelos Estados Unidos, sem revelar os resultados. A medida ocorre em meio à trégua tarifária prorrogada por seis meses e às restrições norte-americanas ao setor de semicondutores. Investidores e corporações globais devem monitorar possíveis retaliações de Pequim no setor tecnológico, elevando o risco de volatilidade cambial e novas restrições ao fluxo comercial bilateral."
    }
   ]
  }
