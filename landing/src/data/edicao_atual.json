@@ -1,15 +1,23 @@
 {
- "data": "2026-12-27",
- "data_extenso": "Domingo, 27 de Dezembro de 2026",
- "editorial": "Aqui estão os principais destaques selecionados para você hoje.",
- "manchete": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
+ "data": "2026-12-28",
+ "data_extenso": "Segunda-feira, 28 de Dezembro de 2026",
+ "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
+ "manchete": "Taxas do Tesouro Direto moderam alta sob tensão geopolítica",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
-    "link": "https://www.infomoney.com.br/mundo/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-eua/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T084313Z_232863446_RC25Y5AG9MO8_RTRMADP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.jpg",
-    "resumo": "O Ministério do Comércio da China concluiu neste domingo duas investigações sobre barreiras comerciais impostas pelos Estados Unidos, sem revelar os resultados. A medida ocorre em meio à trégua tarifária prorrogada por seis meses e às restrições norte-americanas ao setor de semicondutores. Investidores e corporações globais devem monitorar possíveis retaliações de Pequim no setor tecnológico, elevando o risco de volatilidade cambial e novas restrições ao fluxo comercial bilateral."
+    "titulo": "Taxas do Tesouro Direto moderam alta sob tensão geopolítica",
+    "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img_7612_1.jpg",
+    "resumo": "As taxas dos títulos públicos brasileiros reduziram os ganhos na sessão desta segunda-feira, com o Tesouro IPCA+ 2040 cotado a 7,22% e o prefixado 2032 a 13,81%. O movimento ocorreu em meio à cautela global gerada pelo ataque militar dos Estados Unidos a Cuba e à alta do dólar a R$ 5,67. Investidores estrangeiros e locais monitoram os riscos geopolíticos e fiscais brasileiros, com foco nos dados de contas públicas que encerram o calendário de liquidez do ano."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Ex-pesquisadores acusam OpenAI e Anthropic de negligenciarem segurança em IA",
+    "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic.jpg",
+    "resumo": "Sete pesquisadores atuais e antigos apresentaram declarações juramentadas em ação judicial nos Estados Unidos acusando OpenAI e Anthropic de flexibilizarem protocolos de segurança para acelerar lançamentos comerciais. A disputa reflete a intensa rivalidade por market share no setor de inteligência artificial, onde o encurtamento de testes externos visa atropelar concorrentes. Quem lidera o ritmo de entrega ganha vantagem de mercado, enquanto o risco regulatório e o desenvolvimento sem controle independente ameaçam a estabilidade operacional das empresas."
    }
   ]
  }

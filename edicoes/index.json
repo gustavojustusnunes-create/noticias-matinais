@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-28",
+  "data_extenso": "Segunda-feira, 28 de Dezembro de 2026",
+  "manchete": "Taxas do Tesouro Direto moderam alta sob tensão geopolítica",
+  "arquivo_html": "2026-12-28.html"
+ },
+ {
   "data": "2026-12-27",
   "data_extenso": "Domingo, 27 de Dezembro de 2026",
   "manchete": "China conclui investigações comerciais contra barreiras dos Estados Unidos",
@@ -352,11 +358,5 @@
   "data_extenso": "Terça-feira, 27 de Outubro de 2026",
   "manchete": "Governo anuncia medidas fiscais para estabilizar mercado e meta fiscal",
   "arquivo_html": "2026-10-27.html"
- },
- {
-  "data": "2026-10-26",
-  "data_extenso": "Segunda-feira, 26 de Outubro de 2026",
-  "manchete": "Dólar dispara 9% no primeiro pregão após eleição presidencial",
-  "arquivo_html": "2026-10-26.html"
  }
 ]
