@@ -1,23 +1,43 @@
 {
- "data": "2026-12-28",
- "data_extenso": "Segunda-feira, 28 de Dezembro de 2026",
+ "data": "2026-12-29",
+ "data_extenso": "Terça-feira, 29 de Dezembro de 2026",
  "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
- "manchete": "Taxas do Tesouro Direto moderam alta sob tensão geopolítica",
+ "manchete": "Mínima no desemprego esconde menor taxa de participação e risco inflacionário",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Taxas do Tesouro Direto moderam alta sob tensão geopolítica",
-    "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img_7612_1.jpg",
-    "resumo": "As taxas dos títulos públicos brasileiros reduziram os ganhos na sessão desta segunda-feira, com o Tesouro IPCA+ 2040 cotado a 7,22% e o prefixado 2032 a 13,81%. O movimento ocorreu em meio à cautela global gerada pelo ataque militar dos Estados Unidos a Cuba e à alta do dólar a R$ 5,67. Investidores estrangeiros e locais monitoram os riscos geopolíticos e fiscais brasileiros, com foco nos dados de contas públicas que encerram o calendário de liquidez do ano."
+    "titulo": "Mínima no desemprego esconde menor taxa de participação e risco inflacionário",
+    "link": "https://www.infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-14-105720.png",
+    "resumo": "A taxa de desemprego no Brasil recuou para 5,0% no trimestre encerrado em novembro, atingindo a mínima histórica da série do IBGE com 103,8 milhões de ocupados. O recuo estatístico reflete a contração da taxa de participação e a saída de pessoas da força ativa para 66,6 milhões de inativos, mascarando a perda de fôlego na indústria e no campo. Com a renda média no recorde de R$ 3.843, a pressão salarial persistente obriga o Banco Central a manter juros elevados, penalizando empresas altamente endividadas."
+   },
+   {
+    "titulo": "Dólar recua a R$ 5,67 sob reflexo de tensões geopolíticas",
+    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/03/blogging-guide-K5DY18hy5JQ-unsplash_red.jpg",
+    "resumo": "O dólar à vista recuou 0,18% a R$ 5,6704, impulsionado pela baixa global da moeda e pela cautela após ataques militares norte-americanos em Cuba. A desvalorização externa combinou-se com a divulgação da taxa de desemprego brasileira em 5,0% e com a liquidez reduzida anterior ao feriado de Ano Novo. Exportadores perdem margem cambial no curto prazo, enquanto o risco imediato reside na volatilidade geopolítica sobre os fluxos de capitais emergentes."
+   }
+  ],
+  "Geopolítica & Assuntos Globais": [
+   {
+    "titulo": "Conselho de Segurança debate ataque militar dos EUA a Cuba",
+    "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/000a/live/217860c0-039e-11f2-95fd-433a5331e6e7.jpg",
+    "resumo": "O secretário-geral da ONU classificou como violação do direito internacional a ofensiva militar ordenada por Donald Trump que destruiu instalações em Havana. A reunião de emergência foi convocada por China e Rússia para conter a escalada de hostilidades na região caribenha. O governo norte-americano responde com a mobilização simultânea do bloco Escudo das Américas. A disputa paralisa canais diplomáticos multilaterais e eleva o risco de sanções econômicas severas contra aliados latino-americanos de Pequim e Moscou."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "Ex-pesquisadores acusam OpenAI e Anthropic de negligenciarem segurança em IA",
+    "titulo": "China avança na regulamentação de inteligência artificial com projeto abrangente",
+    "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/china.jpg",
+    "resumo": "O Comitê Permanente da Assembleia Popular Nacional da China recebeu um projeto de lei com 81 artigos para regulamentar o setor de inteligência artificial. A proposta estrutura-se em cinco frentes, incluindo coordenação nacional de políticas, controle de riscos de segurança e regras específicas para sistemas classificados como de IA-chave. Gigantes tecnológicos locais enfrentam maior rigor regulatório, enquanto o risco imediato reside na indefinição das penalidades e dos critérios técnicos exatos que definirão a conformidade dos modelos avançados."
+   },
+   {
+    "titulo": "Ex-pesquisadores acusam OpenAI e Anthropic de negligenciarem segurança",
     "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
     "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic.jpg",
-    "resumo": "Sete pesquisadores atuais e antigos apresentaram declarações juramentadas em ação judicial nos Estados Unidos acusando OpenAI e Anthropic de flexibilizarem protocolos de segurança para acelerar lançamentos comerciais. A disputa reflete a intensa rivalidade por market share no setor de inteligência artificial, onde o encurtamento de testes externos visa atropelar concorrentes. Quem lidera o ritmo de entrega ganha vantagem de mercado, enquanto o risco regulatório e o desenvolvimento sem controle independente ameaçam a estabilidade operacional das empresas."
+    "resumo": "Sete pesquisadores atuais e antigos apresentaram declarações juramentadas em ação judicial nos Estados Unidos acusando a OpenAI e a Anthropic de reduzirem protocolos de segurança para acelerar lançamentos. A corrida comercial por dominância em inteligência artificial pressiona empresas a encurtarem testes externos e ignorarem riscos de alinhamento em modelos avançados. O setor enfrenta o risco imediato de intervenção regulatória estatal rigorosa e moratória no desenvolvimento de novos sistemas autônomos."
    }
   ]
  }
