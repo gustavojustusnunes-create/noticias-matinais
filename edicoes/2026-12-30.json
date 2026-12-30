@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-30",
+ "data_extenso": "Quarta-feira, 30 de Dezembro de 2026",
+ "editorial": "Uma curadoria exclusiva com os temas que mais importam para você hoje.",
+ "manchete": "Bolsas de Nova York operam estáveis antes de ata do Fed",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Bolsas de Nova York operam estáveis antes de ata do Fed",
+    "link": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Wall-Street.jpg",
+    "resumo": "Os índices Dow Jones, S&P 500 e Nasdaq registraram oscilações inferiores a 0,15% durante o pregão matutino em Nova York. O comportamento reflete a cautela dos mercados diante da divulgação iminente da ata do Federal Reserve sobre a trajetória dos juros norte-americanos. Investidores liquidam posições de risco e reavaliam portfólios globais, enquanto o setor de companhias aéreas recupera parcialmente perdas recentes decorrentes de tensões geopolíticas internacionais."
+   },
+   {
+    "titulo": "Dólar avança no fechamento de dezembro sob influência da Ptax",
+    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/03/blogging-guide-K5DY18hy5JQ-unsplash_red.jpg",
+    "resumo": "O dólar à vista subiu 0,25%, cotado a R$ 5,6880 às 12h19 desta quarta-feira, impulsionado pela disputa institucional na formação da Ptax de fim de mês e trimestre. O movimento reflete a ânsia de agentes financeiros por ajustes em balanços corporativos, somada ao rendimento dos títulos do Tesouro americano em 5,07%. Investidores agora monitoram a ata do Federal Reserve para recalibrar posições cambiais globais diante de juros projetados entre 4,00% e 4,25%."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Anthropic remove módulo de telemetria após críticas de usuários",
+    "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-3.jpg",
+    "resumo": "A Anthropic retirou do Claude Desktop o módulo Umber Finch, ferramenta que executava 153 consultas nativas e mapeava 136 campos de hardware e atividade sem consentimento prévio. O recurso operou entre 15 e 27 de dezembro, atingindo menos de 10% das contas gratuitas e pagas para conter fraudes de acesso geográfico e revenda de perfis. A remoção estanca perdas imediatas de assinantes e expõe o escrutínio sobre os limites de privacidade corporativa na expansão dos modelos de inteligência artificial."
+   }
+  ]
+ }
+}

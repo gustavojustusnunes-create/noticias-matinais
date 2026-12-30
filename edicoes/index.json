@@ -1,5 +1,11 @@
 [
  {
+  "data": "2026-12-30",
+  "data_extenso": "Quarta-feira, 30 de Dezembro de 2026",
+  "manchete": "Bolsas de Nova York operam estáveis antes de ata do Fed",
+  "arquivo_html": "2026-12-30.html"
+ },
+ {
   "data": "2026-12-29",
   "data_extenso": "Terça-feira, 29 de Dezembro de 2026",
   "manchete": "Mínima no desemprego esconde menor taxa de participação e risco inflacionário",
@@ -352,11 +358,5 @@
   "data_extenso": "Quinta-feira, 29 de Outubro de 2026",
   "manchete": "Mercado Brasileiro: Reprecificação Pós-Eleição e Riscos de Volatilidade",
   "arquivo_html": "2026-10-29.html"
- },
- {
-  "data": "2026-10-28",
-  "data_extenso": "Quarta-feira, 28 de Outubro de 2026",
-  "manchete": "Dólar sobe com incerteza política e expectativa do Fed",
-  "arquivo_html": "2026-10-28.html"
  }
 ]

@@ -1,43 +1,29 @@
 {
- "data": "2026-12-29",
- "data_extenso": "Terça-feira, 29 de Dezembro de 2026",
- "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
- "manchete": "Mínima no desemprego esconde menor taxa de participação e risco inflacionário",
+ "data": "2026-12-30",
+ "data_extenso": "Quarta-feira, 30 de Dezembro de 2026",
+ "editorial": "Uma curadoria exclusiva com os temas que mais importam para você hoje.",
+ "manchete": "Bolsas de Nova York operam estáveis antes de ata do Fed",
  "cadernos": {
   "Macroeconomia & Mercados": [
    {
-    "titulo": "Mínima no desemprego esconde menor taxa de participação e risco inflacionário",
-    "link": "https://www.infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027/",
-    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-14-105720.png",
-    "resumo": "A taxa de desemprego no Brasil recuou para 5,0% no trimestre encerrado em novembro, atingindo a mínima histórica da série do IBGE com 103,8 milhões de ocupados. O recuo estatístico reflete a contração da taxa de participação e a saída de pessoas da força ativa para 66,6 milhões de inativos, mascarando a perda de fôlego na indústria e no campo. Com a renda média no recorde de R$ 3.843, a pressão salarial persistente obriga o Banco Central a manter juros elevados, penalizando empresas altamente endividadas."
+    "titulo": "Bolsas de Nova York operam estáveis antes de ata do Fed",
+    "link": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Wall-Street.jpg",
+    "resumo": "Os índices Dow Jones, S&P 500 e Nasdaq registraram oscilações inferiores a 0,15% durante o pregão matutino em Nova York. O comportamento reflete a cautela dos mercados diante da divulgação iminente da ata do Federal Reserve sobre a trajetória dos juros norte-americanos. Investidores liquidam posições de risco e reavaliam portfólios globais, enquanto o setor de companhias aéreas recupera parcialmente perdas recentes decorrentes de tensões geopolíticas internacionais."
    },
    {
-    "titulo": "Dólar recua a R$ 5,67 sob reflexo de tensões geopolíticas",
-    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+    "titulo": "Dólar avança no fechamento de dezembro sob influência da Ptax",
+    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
     "imagem": "https://www.infomoney.com.br/wp-content/uploads/2026/03/blogging-guide-K5DY18hy5JQ-unsplash_red.jpg",
-    "resumo": "O dólar à vista recuou 0,18% a R$ 5,6704, impulsionado pela baixa global da moeda e pela cautela após ataques militares norte-americanos em Cuba. A desvalorização externa combinou-se com a divulgação da taxa de desemprego brasileira em 5,0% e com a liquidez reduzida anterior ao feriado de Ano Novo. Exportadores perdem margem cambial no curto prazo, enquanto o risco imediato reside na volatilidade geopolítica sobre os fluxos de capitais emergentes."
-   }
-  ],
-  "Geopolítica & Assuntos Globais": [
-   {
-    "titulo": "Conselho de Segurança debate ataque militar dos EUA a Cuba",
-    "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/000a/live/217860c0-039e-11f2-95fd-433a5331e6e7.jpg",
-    "resumo": "O secretário-geral da ONU classificou como violação do direito internacional a ofensiva militar ordenada por Donald Trump que destruiu instalações em Havana. A reunião de emergência foi convocada por China e Rússia para conter a escalada de hostilidades na região caribenha. O governo norte-americano responde com a mobilização simultânea do bloco Escudo das Américas. A disputa paralisa canais diplomáticos multilaterais e eleva o risco de sanções econômicas severas contra aliados latino-americanos de Pequim e Moscou."
+    "resumo": "O dólar à vista subiu 0,25%, cotado a R$ 5,6880 às 12h19 desta quarta-feira, impulsionado pela disputa institucional na formação da Ptax de fim de mês e trimestre. O movimento reflete a ânsia de agentes financeiros por ajustes em balanços corporativos, somada ao rendimento dos títulos do Tesouro americano em 5,07%. Investidores agora monitoram a ata do Federal Reserve para recalibrar posições cambiais globais diante de juros projetados entre 4,00% e 4,25%."
    }
   ],
   "Fronteira Tecnológica & IA": [
    {
-    "titulo": "China avança na regulamentação de inteligência artificial com projeto abrangente",
-    "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/china.jpg",
-    "resumo": "O Comitê Permanente da Assembleia Popular Nacional da China recebeu um projeto de lei com 81 artigos para regulamentar o setor de inteligência artificial. A proposta estrutura-se em cinco frentes, incluindo coordenação nacional de políticas, controle de riscos de segurança e regras específicas para sistemas classificados como de IA-chave. Gigantes tecnológicos locais enfrentam maior rigor regulatório, enquanto o risco imediato reside na indefinição das penalidades e dos critérios técnicos exatos que definirão a conformidade dos modelos avançados."
-   },
-   {
-    "titulo": "Ex-pesquisadores acusam OpenAI e Anthropic de negligenciarem segurança",
-    "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
-    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic.jpg",
-    "resumo": "Sete pesquisadores atuais e antigos apresentaram declarações juramentadas em ação judicial nos Estados Unidos acusando a OpenAI e a Anthropic de reduzirem protocolos de segurança para acelerar lançamentos. A corrida comercial por dominância em inteligência artificial pressiona empresas a encurtarem testes externos e ignorarem riscos de alinhamento em modelos avançados. O setor enfrenta o risco imediato de intervenção regulatória estatal rigorosa e moratória no desenvolvimento de novos sistemas autônomos."
+    "titulo": "Anthropic remove módulo de telemetria após críticas de usuários",
+    "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-3.jpg",
+    "resumo": "A Anthropic retirou do Claude Desktop o módulo Umber Finch, ferramenta que executava 153 consultas nativas e mapeava 136 campos de hardware e atividade sem consentimento prévio. O recurso operou entre 15 e 27 de dezembro, atingindo menos de 10% das contas gratuitas e pagas para conter fraudes de acesso geográfico e revenda de perfis. A remoção estanca perdas imediatas de assinantes e expõe o escrutínio sobre os limites de privacidade corporativa na expansão dos modelos de inteligência artificial."
    }
   ]
  }
