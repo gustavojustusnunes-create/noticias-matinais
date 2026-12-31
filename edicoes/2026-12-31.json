@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-31",
+ "data_extenso": "Quinta-feira, 31 de Dezembro de 2026",
+ "editorial": "As notícias que vão ditar o ritmo do seu dia já estão aqui.",
+ "manchete": "Mercado de trabalho resiliente nos EUA arrefece apostas de afrouxamento monetário",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "Mercado de trabalho resiliente nos EUA arrefece apostas de afrouxamento monetário",
+    "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2025/03/2025-03-13T125225Z_1_LYNXMPEL2C0LK_RTROPTP_4_USA-ECONOMY-JOBS.jpg?fit=1920%2C1280&quality=70&strip=all",
+    "resumo": "Os novos pedidos de auxílio-desemprego nos Estados Unidos subiram para 188 mil na última semana de dezembro, mantendo-se abaixo da projeção de 190 mil. A retração simultânea dos pedidos continuados para 1,637 milhão atesta a resiliência do mercado de trabalho ante o aperto monetário do Federal Reserve. A manutenção dessa solidez reduz o espaço para cortes acelerados nos juros básicos, sustentando os rendimentos dos Treasuries e penalizando ativos de risco dependentes de liquidez ampla."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "Ataques cibernéticos forçam bancos da Europa e Ásia a conter sistemas digitais",
+    "link": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/Bancos-da-Europa-e-sia-reforam-segurana-digital-.jpg",
+    "resumo": "Instituições financeiras na Europa e na Ásia restringiram plataformas digitais e retomaram validações manuais após ataques cibernéticos paralisarem pagamentos por três dias em Malta e desviarem milhões de yuans na China. A fragilidade decorre da dependência de infraestruturas compartilhadas e de fornecedores terceirizados, alvos de invasores munidos de inteligência artificial para explorar brechas sistêmicas. O setor corporativo perde agilidade operacional com liquidações mais lentas, enquanto as instituições financeiras elevam gastos de mitigação sob o risco imediato de novas paralisações."
+   },
+   {
+    "titulo": "Uso de dados da Anthropic pela SpaceX expõe dependência técnica na IA",
+    "link": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/musk_grok-1.jpg",
+    "resumo": "Engenheiros da SpaceX utilizaram respostas do Claude, da Anthropic, para extrair cerca de 100 mil exemplos de código visando treinar o modelo Grok, da xAI. A destilação não autorizada reflete a corrida para mitigar os custos milionários de dados sintéticos sob gargalos de infraestrutura. O conflito arrefeceu apenas quando a SpaceX alugou capacidade computacional à própria rival. A Anthropic resguarda seus modelos, enquanto a xAI expõe vulnerabilidade técnica, elevando o risco regulatório em parcerias cruzadas de computação."
+   }
+  ]
+ }
+}
