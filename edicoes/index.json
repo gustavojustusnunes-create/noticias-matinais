@@ -1,5 +1,11 @@
 [
  {
+  "data": "2027-01-01",
+  "data_extenso": "Sexta-feira, 1 de Janeiro de 2027",
+  "manchete": "Petrobras reduz preço do querosene de aviação em vinte por cento",
+  "arquivo_html": "2027-01-01.html"
+ },
+ {
   "data": "2026-12-31",
   "data_extenso": "Quinta-feira, 31 de Dezembro de 2026",
   "manchete": "Mercado de trabalho resiliente nos EUA arrefece apostas de afrouxamento monetário",
@@ -352,11 +358,5 @@
   "data_extenso": "Sábado, 31 de Outubro de 2026",
   "manchete": "Senado debate alíquota da CBS: impacto fiscal e empresarial",
   "arquivo_html": "2026-10-31.html"
- },
- {
-  "data": "2026-10-30",
-  "data_extenso": "Sexta-feira, 30 de Outubro de 2026",
-  "manchete": "Mercado Precifica Risco Fiscal Pós-Eleição, Elevando Juros Futuros",
-  "arquivo_html": "2026-10-30.html"
  }
 ]
