@@ -1,5 +1,11 @@
 [
  {
+  "data": "2027-01-02",
+  "data_extenso": "Sábado, 2 de Janeiro de 2027",
+  "manchete": "EUA endurecem restrições tecnológicas contra a China após caso Nvidia",
+  "arquivo_html": "2027-01-02.html"
+ },
+ {
   "data": "2027-01-01",
   "data_extenso": "Sexta-feira, 1 de Janeiro de 2027",
   "manchete": "Petrobras reduz preço do querosene de aviação em vinte por cento",
@@ -352,11 +358,5 @@
   "data_extenso": "Domingo, 1 de Novembro de 2026",
   "manchete": "Fonteles no Piauí: Dívida Reduzida, Desafio Fiscal Persiste",
   "arquivo_html": "2026-11-01.html"
- },
- {
-  "data": "2026-10-31",
-  "data_extenso": "Sábado, 31 de Outubro de 2026",
-  "manchete": "Senado debate alíquota da CBS: impacto fiscal e empresarial",
-  "arquivo_html": "2026-10-31.html"
  }
 ]

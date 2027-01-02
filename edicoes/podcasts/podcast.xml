@@ -737,5 +737,12 @@
       <enclosure url="https://raw.githubusercontent.com/gustavojustusnunes-create/noticias-matinais/main/edicoes/podcasts/podcast_2027-01-01.mp3" length="914540" type="audio/mpeg"/>
       <guid isPermaLink="false">anj-2027-01-01</guid>
     </item>
+    <item>
+      <title>Edição de 2027-01-02</title>
+      <description>As notícias desta manhã: 2027-01-02. Apresentado por Leo e Ana.</description>
+      <pubDate>Sat, 02 Jan 2027 15:39:13 +0000</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/gustavojustusnunes-create/noticias-matinais/main/edicoes/podcasts/podcast_2027-01-02.mp3" length="770732" type="audio/mpeg"/>
+      <guid isPermaLink="false">anj-2027-01-02</guid>
+    </item>
   </channel>
 </rss>

@@ -1,0 +1,24 @@
+{
+ "data": "2027-01-02",
+ "data_extenso": "Sábado, 2 de Janeiro de 2027",
+ "editorial": "Fique por dentro do que está movimentando o mercado com nossa seleção diária.",
+ "manchete": "EUA endurecem restrições tecnológicas contra a China após caso Nvidia",
+ "cadernos": {
+  "Macroeconomia & Mercados": [
+   {
+    "titulo": "EUA endurecem restrições tecnológicas contra a China após caso Nvidia",
+    "link": "https://www.infomoney.com.br/mercados/eua-restringem-acesso-da-china-a-chips-de-ia-apos-escandalo-envolvendo-nvidia/",
+    "imagem": "https://www.infomoney.com.br/wp-content/uploads/2024/05/NVIDIA-Endeavor-building-logo_7d2f8234-cc86-4279-9cf8-80a6b485b660-prv.jpg",
+    "resumo": "O presidente Donald Trump permitiu a entrada em vigor de legislação bipartidária que restringe severamente a exportação de chips de inteligência artificial e equipamentos para a China. A medida decorre de escândalos envolvendo a Nvidia e impõe mecanismos rígidos de rastreio para coibir o contrabando de semicondutores. Fabricantes globais enfrentam contrapartidas regulatórias iminentes, enquanto Pequim sinaliza retaliações comerciais que ameaçam o fornecimento de terras raras essenciais para a cadeia industrial norte-americana."
+   }
+  ],
+  "Fronteira Tecnológica & IA": [
+   {
+    "titulo": "China propõe regulação rígida para IA e abre caminho para cooperação global",
+    "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
+    "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/china_ia.jpg",
+    "resumo": "O governo da China apresentou um projeto de lei com 81 artigos que autoriza a interrupção, aplicação de multas e destruição compulsória de modelos de inteligência artificial de risco extremo. A regulamentação impõe auditorias técnicas estritas sobre desenvolvedores locais contra ameaças biológicas ou ataques cibernéticos autônomos, desmontando o discurso de Washington sobre a ausência de freios em Pequim. Empresas chinesas de tecnologia perdem autonomia sob vigilância estatal, enquanto a Casa Branca ganha respaldo para negociar acordos bilaterais de mitigação de riscos."
+   }
+  ]
+ }
+}
