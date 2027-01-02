@@ -1,6 +1,6 @@
 {
-    "timestamp_scan": "2027-01-01T20:58:07.007601-03:00",
-    "data_hoje": "2027-01-01",
+    "timestamp_scan": "2027-01-02T13:30:00.476237-03:00",
+    "data_hoje": "2027-01-02",
     "sistema_geral": "HEALTHY",
     "incidentes": [],
     "auto_recuperacoes": [],
@@ -9,22 +9,21 @@
             "nome": "All News Journal (Edição Diária)",
             "status": "ONLINE",
             "detalhe": "Edição publicada com sucesso (2 notícias).",
-            "ultima_edicao": "2027-01-01",
+            "ultima_edicao": "2027-01-02",
             "horario_previsto": "05:20 BRT",
             "total_itens": 2
         },
         "finance": {
             "nome": "All News Finance",
-            "status": "ONLINE",
-            "detalhe": "Edição de mercado publicada (0 análises).",
-            "ultima_edicao": "2027-01-01",
-            "horario_previsto": "05:25 BRT",
-            "total_itens": 0
+            "status": "WEEKEND_REST",
+            "detalhe": "Mercados fechados aos fins de semana.",
+            "ultima_edicao": "Segunda-feira",
+            "horario_previsto": "Seg-Sex às 05:25"
         },
         "instagram": {
             "nome": "Instagram Daily Posts",
             "status": "PENDING",
-            "detalhe": "Ainda não postou a edição de hoje (2027-01-01).",
+            "detalhe": "Ainda não postou a edição de hoje (2027-01-02).",
             "ultima_edicao": "2026-11-18",
             "horario_previsto": "09:15 BRT"
         },
@@ -39,7 +38,7 @@
             "nome": "Watchdog Sentinela",
             "status": "ACTIVE",
             "detalhe": "Monitoramento em tempo real operando com sucesso.",
-            "ultimo_scan": "2027-01-01 20:58 BRT",
+            "ultimo_scan": "2027-01-02 13:30 BRT",
             "incidentes_abertos": 0
         }
     }
